@@ -1,0 +1,4519 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-30T07:26:12+08:00",
+  "digest_markdown": "",
+  "categoryLabels": {
+    "taiwan": "台灣／公共議題",
+    "world": "國際",
+    "finance": "財經／市場",
+    "tech_ai": "科技／AI",
+    "society_life": "社會／生活"
+  },
+  "categories": [
+    {
+      "key": "taiwan",
+      "label": "台灣／公共議題"
+    },
+    {
+      "key": "world",
+      "label": "國際"
+    },
+    {
+      "key": "finance",
+      "label": "財經／市場"
+    },
+    {
+      "key": "tech_ai",
+      "label": "科技／AI"
+    },
+    {
+      "key": "society_life",
+      "label": "社會／生活"
+    }
+  ],
+  "source_status": [
+    {
+      "category": "finance",
+      "collected_at": "2026-11-29T07:01:21.297957+08:00",
+      "date": "2026-11-28",
+      "items": 43,
+      "label": "財經／市場",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-11-28/finance.jsonl",
+      "published_date_filter": "2026-11-28",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:16.787572+08:00",
+          "found": 21,
+          "kept": 4,
+          "name": "中央社財經",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/afe.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:17.511225+08:00",
+          "found": 60,
+          "kept": 38,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/business"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:18.355644+08:00",
+          "found": 30,
+          "kept": 1,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6644"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:20.568803+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/10"
+        }
+      ],
+      "file": "finance.status.json"
+    },
+    {
+      "category": "society_life",
+      "collected_at": "2026-11-29T07:01:40.538071+08:00",
+      "date": "2026-11-28",
+      "items": 134,
+      "label": "社會／生活",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-11-28/society_life.jsonl",
+      "published_date_filter": "2026-11-28",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:27.311809+08:00",
+          "found": 40,
+          "kept": 7,
+          "name": "中央社社會",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/asoc.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:27.772273+08:00",
+          "found": 40,
+          "kept": 16,
+          "name": "中央社生活",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/ahel.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:28.194228+08:00",
+          "found": 80,
+          "kept": 42,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/life"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:29.135065+08:00",
+          "found": 80,
+          "kept": 45,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/society"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:30.026274+08:00",
+          "found": 31,
+          "kept": 13,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6639"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:32.367025+08:00",
+          "found": 46,
+          "kept": 9,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6649"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:35.204314+08:00",
+          "found": 40,
+          "kept": 2,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/11195"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:38.859200+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/5"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:39.264487+08:00",
+          "found": 4,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/7"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:39.629518+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/12"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:40.089484+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/3"
+        }
+      ],
+      "file": "society_life.status.json"
+    },
+    {
+      "category": "taiwan",
+      "collected_at": "2026-11-29T07:01:12.790976+08:00",
+      "date": "2026-11-28",
+      "items": 285,
+      "label": "台灣／公共議題",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-11-28/taiwan.jsonl",
+      "published_date_filter": "2026-11-28",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:00.886408+08:00",
+          "found": 100,
+          "kept": 88,
+          "name": "中央社政治",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/aipl.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:03.164628+08:00",
+          "found": 300,
+          "kept": 179,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/politics"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:06.109869+08:00",
+          "found": 55,
+          "kept": 5,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6638"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:08.952610+08:00",
+          "found": 21,
+          "kept": 13,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6640"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:11.069955+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/1"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:11.663440+08:00",
+          "found": 4,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/11"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:12.259501+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/9"
+        }
+      ],
+      "file": "taiwan.status.json"
+    },
+    {
+      "category": "tech_ai",
+      "collected_at": "2026-11-29T07:01:27.311264+08:00",
+      "date": "2026-11-28",
+      "items": 16,
+      "label": "科技／AI",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-11-28/tech_ai.jsonl",
+      "published_date_filter": "2026-11-28",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:21.298560+08:00",
+          "found": 18,
+          "kept": 0,
+          "name": "中央社科技",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/ait.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:21.843631+08:00",
+          "found": 12,
+          "kept": 12,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://3c.ltn.com.tw/"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:22.172386+08:00",
+          "found": 15,
+          "kept": 3,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://tech.udn.com/tech/cate/123454"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:25.022740+08:00",
+          "found": 15,
+          "kept": 1,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://tech.udn.com/tech/cate/123153"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:26.782200+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/6"
+        }
+      ],
+      "file": "tech_ai.status.json"
+    },
+    {
+      "category": "world",
+      "collected_at": "2026-11-29T07:01:16.786815+08:00",
+      "date": "2026-11-28",
+      "items": 89,
+      "label": "國際",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-11-28/world.jsonl",
+      "published_date_filter": "2026-11-28",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:12.793198+08:00",
+          "found": 60,
+          "kept": 30,
+          "name": "中央社國際",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/aopl.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:13.299421+08:00",
+          "found": 80,
+          "kept": 40,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/world"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:14.197432+08:00",
+          "found": 41,
+          "kept": 19,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/7225"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-11-29T07:01:16.291553+08:00",
+          "found": 2,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/4"
+        }
+      ],
+      "file": "world.status.json"
+    }
+  ],
+  "selection": {
+    "candidateEventCount": 162,
+    "displayedCardCount": 34,
+    "hiddenCardCount": 128,
+    "categoryCounts": {
+      "taiwan": 10,
+      "society_life": 10,
+      "world": 10,
+      "finance": 4
+    },
+    "policy": {
+      "maxEventCards": 36,
+      "defaultCategoryLimit": 10,
+      "categoryLimits": {
+        "taiwan": 10,
+        "world": 10,
+        "finance": 4,
+        "tech_ai": 4,
+        "society_life": 10
+      },
+      "mutedKeywords": [
+        "今彩539",
+        "大樂透",
+        "威力彩",
+        "雙贏彩",
+        "彩券",
+        "星座運勢"
+      ],
+      "interestKeywords": [
+        "國防",
+        "國安",
+        "中國",
+        "美國",
+        "台海",
+        "台積電",
+        "半導體",
+        "AI",
+        "央行",
+        "物價"
+      ],
+      "keywordBoostPoints": 24,
+      "maxKeywordBoostsPerEvent": 3,
+      "excludedTitlePatterns": [
+        "今彩539",
+        "大樂透",
+        "威力彩",
+        "雙贏彩",
+        "彩券",
+        "星座運勢"
+      ],
+      "sourceWeighting": {
+        "enabled": true,
+        "baselineSources": [
+          "中央社",
+          "公視新聞"
+        ],
+        "opinionatedSources": [
+          "自由時報",
+          "聯合新聞網"
+        ],
+        "baselineEffectiveArticlePoints": 22.0,
+        "opinionatedEffectiveArticlePoints": 8.0,
+        "otherEffectiveArticlePoints": 18.0,
+        "sourceCountPoints": 8.0,
+        "crossTypeBonus": 16.0,
+        "baselinePairBonus": 12.0,
+        "opinionatedOnlyPenalty": 24.0,
+        "dominantSourcePenalties": [
+          {
+            "ratio": 0.85,
+            "penalty": 24.0
+          },
+          {
+            "ratio": 0.7,
+            "penalty": 12.0
+          }
+        ]
+      }
+    }
+  },
+  "pinned": [],
+  "cards": [
+    {
+      "id": "2026-11-28-e001",
+      "date": "2026-11-28",
+      "title": "台中議會最新組成 民進黨29席最多、國民黨28席",
+      "summary": "九合一選舉結果28日晚出爐，台北市議員第四選區（中山、大同）民進黨新人林子揚，以1萬3284票順利當選，助民進黨守住4席全上的席次，他發表當選感言時，除感謝選民支持，也宣布將此...",
+      "detailSummary": "九合一選舉結果28日晚出爐，台北市議員第四選區（中山、大同）民進黨新人林子揚，以1萬3284票順利當選，助民進黨守住4席全上的席次，他發表當選感言時，除感謝選民支持，也宣布將此...",
+      "fallbackSummary": "九合一選舉結果28日晚出爐，台北市議員第四選區（中山、大同）民進黨新人林子揚，以1萬3284票順利當選，助民進黨守住4席全上的席次，他發表當選感言時，除感謝選民支持，也宣布將此...",
+      "fallbackDetailSummary": "九合一選舉結果28日晚出爐，台北市議員第四選區（中山、大同）民進黨新人林子揚，以1萬3284票順利當選，助民進黨守住4席全上的席次，他發表當選感言時，除感謝選民支持，也宣布將此...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657019"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280228.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7321/9907943"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:57:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉結果28日晚出爐，台北市議員第四選區（中山、大同）民進黨新人林子揚，以1萬3284票順利當選，助民進黨守住4席全上的席次，他發表當選感言時，除感謝選民支持，也宣布將此...",
+          "title": "沈伯洋政見不落空！林子揚捐選舉補助金 盼延續「台北研究院」構想",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657019"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:59:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "民進黨台北市長候選人沈伯洋在此次選戰掀起洋流，打出精彩一役，最終得票數66萬4586票，得票率45.69%。雖未能突破陳水扁在1998年創下的68萬8072票，45.91%得票...",
+          "title": "惜未能突破「阿扁障礙」！沈伯洋得票數成民進黨北市長選舉歷來第二高",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656943"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:57:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台中議會最新組成 民進黨29席最多、國民黨28席",
+          "url": "https://www.cna.com.tw/news/aipl/202611280228.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:52:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選戰落幕，全台矚目的台北市選戰最後由蔣萬安成功連任。蔣萬安最終得票78萬1312票，根據《公職人員選舉罷免法》，推估蔣萬安這次可獲2343萬9360元。 依《公職人員...",
+          "title": "上次拿1700萬！蔣萬安「選舉補助款」這次可以拿「這麼多」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656873"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:46:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "嘉義縣議員選舉民進黨過半 府會皆由綠營掌控",
+          "url": "https://www.cna.com.tw/news/aipl/202611280219.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:43:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "嘉義市議員席次23席，東區應選10席、西區應選13席，今晚選舉結果，民進黨拿下6席持平；國民黨維持8席；無黨籍拿下9席，雖然比本屆減少1席，人數仍最具優勢。 市議員選舉第...",
+          "title": "嘉義市議員選舉藍綠持平 民進黨6席、國民黨8席、無黨籍9席",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656892"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:40:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 13:28 更新時間22:40 蕭燐洪、蕭文乾父子檔分別參選台南、台北市長，兩人各繳交120萬元登記保證金，能否拿回保證金成話題。今晚選舉結果出爐，蕭燐洪僅獲得52...",
+          "title": "得票數未達標！父子檔參選台南、台北市長 240萬保證金拿不回來了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656277"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:34:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "九合一選舉 各縣市議員當選名單【不斷更新】",
+          "url": "https://www.cna.com.tw/news/aipl/202611285007.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:31:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "宜蘭縣議員選舉爆冷門，被視下屆議長熱門人選的副議長陳漢鍾、議員陳玉萍意外落選，跌破不少人眼鏡。 羅東選區議員應選5席，有8人登記參選，國民黨提名的陳漢鍾得票數排名第6位，...",
+          "title": "宜縣議員選舉爆冷門 下屆議長熱門人選陳漢鍾、陳玉萍意外落馬",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656889"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:22:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "桃園市議會席次 藍增綠持平、民眾黨破蛋搶下2席",
+          "url": "https://www.cna.com.tw/news/aipl/202611280209.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:22:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "因國民黨立委萬美玲之子佀廣洋涉入霸凌等爭議，而改名為「王妃天崩開局穿越整頓霸凌者佀廣洋」的前JKF女郎，參選桃園市第1選區（桃園區）市議員，驚人的以得票率12.74%、2萬95...",
+          "title": "反霸凌衝上榜首 「王妃」當選桃園市議員暫不改名",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656867"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:19:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉投票結果揭曉，苗栗縣議員選舉仍以藍營為大贏家，民進黨苗栗隊8席全上，較本屆議員席次增加一席；因表態「票投鍾東錦」、選前被開除黨籍的前立委杜文卿角逐被視為民進黨票倉的苗...",
+          "title": "民進黨苗栗隊 縣議員全壘打8席全上 前立委杜文卿落選頭",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656887"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:18:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "基隆議員民眾黨首獲2席 國民黨持平、民進黨減1席",
+          "url": "https://www.cna.com.tw/news/aipl/202611280204.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:17:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "黨政高層：九合一選舉如地殼變動 浮現3大國民意志",
+          "url": "https://www.cna.com.tw/news/aipl/202611280203.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:15:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新竹市第12屆市議員選舉結果揭曉，此次應選35席，其中國民黨提名18人，12人當選。民進黨提名11人，當選9席。民眾黨提名7人，當選5席。時代力量提名3人，當選3席。另無黨籍有...",
+          "title": "新竹市議員選舉 藍綠白黃版圖成形",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656824"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:10:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "嘉義市議會龍頭爭霸 藍綠支持動向成關鍵",
+          "url": "https://www.cna.com.tw/news/aipl/202611280202.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:05:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "65席高市議員選舉結果，民進黨贏得33席獨力過半，加上多位友好議員席次，掌握下屆正、副議長選舉優勢。 綠營分析，洋流效益加上八包煎餃（左楠區議員候選人張以理）在網路創...",
+          "title": "洋流加八包煎餃 民進黨高市議員搶下33席獨力過半",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656855"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:03:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "連江縣議會版圖變更 無黨籍與國民黨分庭抗禮",
+          "url": "https://www.cna.com.tw/news/aipl/202611280196.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:57:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一選舉結果揭曉，民眾黨首度在桃園市議員選舉拿下席次！此次提名4人，桃園區徐千晴、平鎮區吳正吉雙雙當選，龜山區周曉芸則以落選者最高票與議席擦身而過。下屆桃園市議會共有...",
+          "title": "民眾黨首度攻進桃園市議會！徐千晴、吳正吉當選 組黨團還差1人",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656812"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:56:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "新竹市議會藍白合計17席未過半 民進黨增為9席",
+          "url": "https://www.cna.com.tw/news/aipl/202611280192.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:54:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "高雄市長選舉5位候選人中有3人得票沒破萬，距離保證金發還門檻23.1萬票有相當距離，依照規定將沒收3人各自繳交的120萬元保證金。 中選會說明，依公職人員選舉罷免法第32...",
+          "title": "高雄市長選舉3人得票未達門檻 120萬元保證金沒了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656793"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:52:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "九合一選舉落幕 賴清德：中央將持續扮演地方最堅定夥伴",
+          "url": "https://www.cna.com.tw/news/aipl/202611280190.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:46:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一大選落幕，除了花蓮縣無黨籍候選人張峻與國民黨候選人游淑貞僅差268票聲請驗票，各縣市結果大致底定。本報在此為讀者整理六都（台北市、新北市、桃園市、台中市、台南市、高...",
+          "title": "九合一大選落幕！國民黨丟掉台中 六都版圖藍綠各半",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656768"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:33:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "2026九合一選舉",
+          "title": "黃國昌：民眾黨拿下逾30席議員 6縣市可成立黨團",
+          "url": "https://www.cna.com.tw/news/aipl/202611280176.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:32:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026年基隆市議員選舉結果揭曉，民眾黨提名4席基隆市議員，終於成功破蛋；安樂區市議員候選人李文耀、信義區黃申棟2人以新人之姿，在2026年九合一大選「藍白合」策略下，順利當選...",
+          "title": "2026年基市議員選舉 民眾黨成功破蛋 安樂區李文耀、信義區黃申棟當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656772"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:26:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新竹縣竹北市長開票情形幾乎大勢底定，民進黨候選人曾聖凱今（28日）晚近9點先行發表當選感言，坦言心情非常激動，並感謝鄭朝方市長知遇之恩以及所有好朋友一路以來的信任與支持；他...",
+          "title": "民進黨曾聖凱自行宣布當選竹北市長 感謝鄭朝方知遇之恩盼接棒建設",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656771"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:26:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 20:10更新時間 21:26 2026全國性公民投票第22案「廢除非核家園」公投開票進度已達99.97％，本報特別為讀者整理公投開票情形，目前有效同意票743萬...",
+          "title": "「廢除非核家園」公投同意達743萬 已跨過門檻 （不斷更新）",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656391"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:22:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台南市議會第5屆市議員選舉結果今晚揭曉，應選57席，民進黨拿下26席、國民黨15席、無黨籍與無黨團結聯盟合併計14席、台聯1席、民眾黨首度搶下1席、基進黨0席，民進黨即便加上泛...",
+          "title": "未過半！民進黨台南市掉2席議員 議長爭霸添變數",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656755"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:22:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "民進黨台中市長候選人何欣純今晚8點45分宣布當選，她率領競選團隊及議員台中隊，向現場持者致謝，她說，今天投票結果不是她個人勝利，勝利是屬於全體希望改變台中的市民，一起寫下新一頁...",
+          "title": "何欣純自行宣布當選 致意江啟臣副院長：中央地方攜手為台中打拚",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656760"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:21:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "史上最拉鋸的花蓮縣長選舉！花蓮縣長選舉三腳督晚間開票過程中，國民黨游淑貞、無黨籍張峻纏鬥，票數在數百票內拉鋸，稍早開票結果出爐，張峻以62170票、輸給游淑貞的62443票，差...",
+          "title": "只差268票！游淑貞陣營沒說自己贏 反稱「張峻自行宣布敗選」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656698"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:17:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台北市議員選舉結果今（28）日晚出爐，台北市第四選區（中山、大同）此次14人搶8席，民進黨提名的林亮君、顏若芳、林子揚、賴俊翰4人全數當選，泛藍陣營則由國民黨現任副議長葉林傳、...",
+          "title": "北市中山大同綠4席全壘打！陳怡君、朱政騏落選 藍新人也摃龜",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656738"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:16:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一大選今（28日）下午4時結束投票，各地陸續展開開票作業，選舉結果備受各界關注。其中「空難倖存空姐」民進黨高雄市第10選區議員候選人黃敬雅最終以3萬3047票，以18.87％...",
+          "title": "選區最高票！「空難倖存空姐」黃敬雅當選高雄市議員",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656711"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:16:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台灣民眾黨在台中市原本只有江和樹一席市議員，這次選舉提名陳志祥、連小華、劉芩妤、邱于珊、許書豪、江和樹6人，結果，除江和樹外，連小華及劉芩妤都順利當選，民眾黨在台中市一口氣增加...",
+          "title": "民眾黨在台中拿下3席 將順利成立黨團",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656742"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:16:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台中市長選舉結果出爐，國民黨台中市長候選人江啟臣在市長盧秀燕陪同下於今晚8點40宣佈敗選。盧秀燕表示，對江啟臣這次沒有競選成功，感到非常抱歉，感謝票投江啟臣的市民，也向何欣純當...",
+          "title": "台中市變天！江啟臣宣布敗選 盧秀燕陪同致歉",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656749"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:16:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026年九合一大選今（28日）登場，各地戰果陸續出爐。兼任民進黨主席的總統賴清德表示，「雖然選舉總有勝負，但民主永遠是贏家」，選舉結果反映出國民最真實的心聲，未來中央政府...",
+          "title": "九合一大選》賴清德：民主永遠是贏家 中央不分政黨與地方合作",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656758"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:14:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "桃中南風雲",
+          "title": "鄭朝方當選新竹縣長 盼延續竹北經驗促全縣均衡發展",
+          "url": "https://www.cna.com.tw/news/aipl/202611280168.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:14:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "新北市長選舉 李四川自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280167.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一地方公職人員選舉今（28）日舉行投開票，在全台22個縣市中，共有8位現任縣市長尋求連任，包括台北市蔣萬安、桃園市張善政、新竹市高虹安、連江縣王忠銘、基隆市謝國樑、苗...",
+          "title": "九合一選舉》8位現任縣市長連任保衛戰 全數勝選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656510"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:11:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台北市議員選舉結果今（28）晚出爐，台灣民眾黨這次在台北市6個選區各提名1席，6名候選人全數當選，其中4名現任議員黃瀞瑩、陳宥丞、林珍羽、張志豪全數成功連任，另外2名新人許甫、...",
+          "title": "北市民眾黨議員6席全上 藍營老將秦慧珠、鍾小平雙落馬",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656751"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:11:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "2026九合一選舉",
+          "title": "九合一選舉揭曉 賴清德：選舉總有勝負、民主永遠是贏家",
+          "url": "https://www.cna.com.tw/news/aipl/202611280165.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:11:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉今（28日）落幕，民眾黨在全台共提名64人參選縣市議員，民眾黨創黨主席黃國昌稍早表示，民眾黨已確定在全國拿下超過30位以上的議員席次，後續會規劃在新北市、台中市、新竹...",
+          "title": "4年前取得14席議員 黃國昌：今天已確定全國拿下30席以上",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656739"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T21:10:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "廢除非核家園公投通過 廢核團體提3點聲明",
+          "url": "https://www.cna.com.tw/news/ahel/202611280164.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:09:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉28日晚間開票，花蓮縣13個鄉鎮市長選舉出爐，初步統計，無黨籍當選8席、國民黨當選5席，現任者中，玉里鎮長龔文俊連任失敗，花蓮市長魏嘉彥、瑞穗鄉長吳萬德、萬榮鄉長梁光...",
+          "title": "花蓮13鄉鎮市長出爐 無黨籍8席、國民黨5席 龔文俊連任失敗",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656707"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:08:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "國民黨新竹縣長候選人徐欣瑩今晚8點15分左右坐著輪椅現身國民黨新竹縣黨部，坦然宣布敗選，也祝福對手鄭朝方獲勝，她說，尊重鄉親的選擇，且依舊深愛新竹縣，未來他會繼續努力，只要...",
+          "title": "徐欣瑩宣布敗選 楊文科辭國民黨新竹縣黨部主委",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656713"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:06:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026年嘉義市長選舉今天投開票，下午4點開票後，民進黨市長候選人王美惠票數一路領先對手藍白共推的民眾黨市長候選人張啓楷，晚間8時許，王美惠得票率過半，突破當選門檻，王美惠現身...",
+          "title": "王美惠當選嘉市長 感性謝票落淚",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656729"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:06:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "民進黨在宜蘭縣各鄉鎮市共提名14席議員，在沈伯洋洋流與林國漳暖流的帶動下揮出「全壘打」佳績；不過，宜縣共34席議員，民進黨並未過半，正、副議長選舉勢必尋求跨黨派的合作空間。 ...",
+          "title": "民進黨宜蘭縣議員提名14席「全壘打」通通當選 席次成長3席",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656712"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:05:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "賴瑞隆自行宣布當選 喊讓高雄繼續南方崛起",
+          "url": "https://www.cna.com.tw/news/aipl/202611280163.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:04:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選戰開票大致底定。台北市長蔣萬安本次選戰戰略最後的「藍白合」一搏，讓自家藍營小雞陷入危險處境。5屆台北市議員鍾小平就是受害者之一，在本次選戰中落馬無緣連任，比上次少了488...",
+          "title": "藍白合受害者！5屆台北市議員鍾小平落馬 比上次少這麼多票...",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656642"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:56:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "決戰在新北",
+          "title": "李四川守住新北市 蘇巧慧自行宣布敗選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280161.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:50:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "兵家必爭",
+          "title": "新竹縣長選舉 徐欣瑩自行宣布敗選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280158.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:49:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "高虹安",
+          "title": "高虹安連任新竹市長 學者：藍白合作是勝選關鍵",
+          "url": "https://www.cna.com.tw/news/aipl/202611280157.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:43:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "兵家必爭",
+          "title": "民進黨王美惠在地深耕多年 當選嘉義市長贏回民主聖地",
+          "url": "https://www.cna.com.tw/news/aipl/202611280155.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:42:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "桃中南風雲",
+          "title": "台中政黨輪替 國民黨江啟臣自行宣布敗選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280154.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:38:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "高虹安",
+          "title": "高虹安連任新竹市長 盼修復對立、檢視各方政見",
+          "url": "https://www.cna.com.tw/news/aipl/202611280153.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:27:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台北市長選舉 蔣萬安自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280151.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:25:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "桃中南風雲",
+          "title": "桃園市長選舉 張善政自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280150.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:18:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "澎湖縣綠地變藍天 陳振中贏得縣長選舉",
+          "url": "https://www.cna.com.tw/news/aipl/202611280149.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:17:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "高雄市長選舉 賴瑞隆自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280148.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:17:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "兵家必爭",
+          "title": "新竹縣長選舉 鄭朝方自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280147.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:17:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "廢除非核家園公投",
+          "title": "廢除非核家園公投通過 同意票跨過1/4門檻",
+          "url": "https://www.cna.com.tw/news/aipl/202611280146.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T19:29:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "2026選舉今晚開票，彰化縣被羈押禁見的3名縣議員候選人，北斗區謝典霖暫時以第二高票領先，另兩人在當選邊緣；目前北斗區、溪湖區開票約三成，選舉結果以中央選舉委員會公告為準。",
+          "title": "彰化三縣議員被羈押禁見 今晚選舉開票中結果各不同",
+          "url": "https://udn.com/news/story/7321/9907943"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "廖姓樁腳涉嫌幫南投縣議員第二選區洪姓候選人，及中寮鄉第四選區賴姓鄉民代表候選，以每票3000元向選民買票；另外鹿谷鄉黃姓樁腳以每票1000元，為第二選區王姓鄉民代候選人買票，南...",
+          "title": "涉幫縣議員、鄉代候選人現金買票 南投2樁腳羈押禁見",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656487"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T17:07:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一地方選舉正如火如荼地開票中，全台民眾無不關注最新情況，不過，目前在中國微博熱搜第1的竟是綜藝節目，而且前50大熱搜都沒有台灣選舉的消息。 從中國微博可以看到，目前熱搜...",
+          "title": "全台關注選舉開票 中國微博熱搜談綜藝節目",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656457"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:01:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "九合一選舉投票 警政署：全國共計177件違規",
+          "url": "https://www.cna.com.tw/news/asoc/202611280087.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:45:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "花蓮地檢署近日一口氣查獲4起候選人或樁腳涉嫌賄選，涉及富里鄉民代表、新城鄉長、玉里鎮里長及縣議員選舉，其中富里鄉杜姓候選人遭法院裁定羈押禁見，其餘4名被告分別以2萬至3萬元交保。截至目前，花蓮檢調已偵辦388件、952人，其中以現金買票案件最多，共177件。",
+          "title": "花蓮檢調查賄不手軟！4案再逮候選人、樁腳 累積賄選案達388件",
+          "url": "https://udn.com/news/story/7321/9907725"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:27:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "南投縣選舉投票日前夕再爆2起現金賄選案，中寮鄉出現縣議員、鄉民代表「二合一套票」，每票3000元，鹿谷鄉則以每票1000元買票，2名樁腳均遭羈押禁見。南投地檢署統計，目前已有3名候選人因涉賄選遭羈押，選後仍將持續追查。",
+          "title": "投票前一天還在買票！南投2鄉鎮爆賄選 全縣已有3名候選人在押",
+          "url": "https://udn.com/news/story/7321/9907701"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:22:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "有民眾今天早上出門投票，發現國民黨台北市議員候選人李易儒一輛宣傳車，停放在雙蓮國小外一處停車格，由於車上貼有旗幟跟貼紙，質疑違反選罷法而報警。警方到場時同步通知選委會監察小組委...",
+          "title": "一旁就是投票所！國民黨議員候選人宣傳車違停 警開單舉發",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656419"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:01:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "彰化議員候選人涉買票 運鈔車司機遭收押禁見",
+          "url": "https://www.cna.com.tw/news/asoc/202611280079.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T13:45:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "九合一選舉投票全國上半天共65件違規 手機等攝影器材帶進投票最多",
+          "url": "https://www.cna.com.tw/news/asoc/202611280066.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T12:39:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉投開票今（28日）如火如荼地舉行，不過中國微博方面對此不知是否刻意壓制，在目前的50大熱搜裡只有1篇文章提及，而且還是在攻擊民進黨候選人。 從中國微博可以看到，目...",
+          "title": "中國微博冷處理台灣選舉 唯一熱搜在攻擊民進黨",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656211"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:46:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台灣九合一地方選舉28日投票，澳洲廣播公司（ABC）當天發表分析報導指出，這場選舉不只是縣市長及基層民意代表改選，更是總統賴清德政府的「期中考」，其結果將直接牽動2028年總統...",
+          "title": "地方大選成賴清德期中考！澳媒解析九合一 直接牽動2028局勢",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656099"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:39:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉今（28日）投開票，日本媒體也相當關注，直指民進黨、國民黨著眼於2028年總統大選，在這次的地方選舉中展開激戰，並點出中國持續施壓賴清德政府。 據《共同社》報導，...",
+          "title": "日媒關注台灣選舉 直指中國持續施壓",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656164"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T10:55:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "澳洲維多利亞州選舉投票 保守派可望擊敗執政工黨",
+          "url": "https://www.cna.com.tw/news/aopl/202611280034.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 73,
+      "displayScore": 269.6631201133179,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 73,
+        "source_count": 3,
+        "base_score": 242.66312011331792,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 269.6631201133179,
+        "source_article_counts": {
+          "自由時報": 38,
+          "中央社": 32,
+          "聯合新聞網": 3
+        },
+        "baseline_effective_articles": 6.0,
+        "opinionated_effective_articles": 8.832890014164741,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5205479452054794,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "中國"
+      ],
+      "selectionReason": "文章數：73；來源數：3；分數：270；基準有效篇數：6.0；立場有效篇數：8.8；跨類型加分：+16；命中重點字：中國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e002",
+      "date": "2026-11-28",
+      "title": "嘉義市長選舉3人得票未達門檻 16萬保證金沒了",
+      "summary": "台北市長選舉結果揭曉，投票率72.14%，台北市長蔣萬安以78萬1312票、得票率53.72%，領先民進黨沈伯洋的66萬4586票，順利連任，相差約11萬餘票，是歷屆兩黨得票數...",
+      "detailSummary": "台北市長選舉結果揭曉，投票率72.14%，台北市長蔣萬安以78萬1312票、得票率53.72%，領先民進黨沈伯洋的66萬4586票，順利連任，相差約11萬餘票，是歷屆兩黨得票數...",
+      "fallbackSummary": "台北市長選舉結果揭曉，投票率72.14%，台北市長蔣萬安以78萬1312票、得票率53.72%，領先民進黨沈伯洋的66萬4586票，順利連任，相差約11萬餘票，是歷屆兩黨得票數...",
+      "fallbackDetailSummary": "台北市長選舉結果揭曉，投票率72.14%，台北市長蔣萬安以78萬1312票、得票率53.72%，領先民進黨沈伯洋的66萬4586票，順利連任，相差約11萬餘票，是歷屆兩黨得票數...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657018"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280237.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:49:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台北市長選舉結果揭曉，投票率72.14%，台北市長蔣萬安以78萬1312票、得票率53.72%，領先民進黨沈伯洋的66萬4586票，順利連任，相差約11萬餘票，是歷屆兩黨得票數...",
+          "title": "洋流還在！蔣萬安獲78萬票連任台北市長 藍綠差距11萬票歷屆最少",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657018"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:25:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台北市長選舉投票率72.14% 蔣萬安78萬1312票當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280237.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:25:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 18:40更新時間 23:25 最終得票數 南投縣長選戰，民進黨温世政挑戰尋求連任的國民黨許淑華，下午4點甫開票，雙方票數還呈現拉鋸，但到傍晚5點多，票...",
+          "title": "南投縣長選舉》許淑華得票率62.5％ 温世政37.5％",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656556"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "嘉義市長選舉候選人登記時繳交保證金16萬元，今天選舉結果，5名市長候選人中，除了民進黨市長候選人王美惠、藍白共推的民眾黨市長候選人張啟楷得票數達門檻，可發還保證金，其餘3人因未...",
+          "title": "嘉義市長選舉3人得票未達門檻 16萬保證金沒了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656980"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:07:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台中市長選舉今年有民進黨何欣純、國民黨江啟臣和司法正義黨洪麗華參選，登記時都有繳120萬元保證金，依據選罷法規定，得票要達選舉人數10%，也就是至少要拿到23萬票，才能拿回保證...",
+          "title": "台中市長選舉出爐 洪麗華僅拿1.4萬票 120萬保證金將被沒收",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656957"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:52:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "周春米大勝10萬票連任 綠營屏東連續執政邁入第8任",
+          "url": "https://www.cna.com.tw/news/aipl/202611280224.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:45:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一地方公職人員選舉今（28）日投開票，台北市長由國民黨現任市長蔣萬安成功連任，民進黨候選人沈伯洋晚間承認敗選並致電祝賀；不過在全台縣市長版圖方面，民進黨不僅守住南台灣...",
+          "title": "洋流未能翻轉台北仍有5大收穫！律師分析蔣萬安連任代價：還能選2032嗎？",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656878"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:39:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 16:20更新時間 22:39 2026年九合一地方選舉正在如火如荼開票中，花蓮縣長選情陷入三腳督激戰，由國民黨候選人游淑貞對決無黨籍候選人張峻、魏嘉賢，本報特別...",
+          "title": "花蓮縣長選舉開票 游淑貞宣布勝選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656385"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:28:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "政績獲肯定 周春米連任續領屏東邁向新局",
+          "url": "https://www.cna.com.tw/news/aipl/202611280213.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:25:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台南市長選舉結果揭曉！民進黨候選人陳亭妃以52.49%得票率、52萬1419票，擊敗國民黨候選人謝龍介，確定當選台南市長，成為「台南400年」來首位女性市長，寫下地方政治新頁。...",
+          "title": "台南400年首位女市長出爐！陳亭妃52.49％勝謝龍介 投票率64.2％創高",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656859"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:24:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "雲林縣長選舉結果一波三折，晚間國民黨縣長候選人張嘉郡宣布內部計票確定勝選，但是否當選？將等選委會公布。 張嘉郡晚間9時許在雲林縣長張麗善的陪同下出現在虎尾競選總部，她說，縣長...",
+          "title": "張嘉郡自行宣布勝選 最終結果待選委會公布",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656898"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:56:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "兵家必爭",
+          "title": "王美惠當選嘉義市長 承諾打造更幸福城市",
+          "url": "https://www.cna.com.tw/news/aipl/202611280193.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:52:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "蔣萬安挺過最激烈選戰 凝聚支持力量成功連任",
+          "url": "https://www.cna.com.tw/news/aipl/202611280189.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:50:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "兵家必爭",
+          "title": "雲林縣長選舉 張嘉郡自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280185.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:50:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "向來國民黨稱霸的花蓮縣，今年國民黨徵召參選的花蓮縣長候選人游淑貞，因票數只贏無黨籍張峻268票，晚上8點多游陣營宣布「張峻陣營宣布敗選」卻沒提自己勝選，游淑貞直到晚上9點才...",
+          "title": "只贏268票游淑貞笑不出來！張峻將驗票 傅崐萁：一切依法辦理",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656814"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:49:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "陳玉珍逾六成得票率當選金門縣長 長年地方耕耘獲肯定",
+          "url": "https://www.cna.com.tw/news/aipl/202611280184.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:45:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一地方公職人員選舉今（28）日舉行投開票，無黨籍縣議員曾玟學與國民黨籍縣議員徐功凡捉對廝殺，兩人開票過程中票數緊咬、互有領先，最終曾玟學以微幅差距驚險勝出並自行宣布當...",
+          "title": "曾玟學宣布當選頭份市長！賴品妤現身甜蜜擁抱 網喊：女僕裝要最華麗的",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656778"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:44:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "許淑華成功連任南投縣長 温世政：留鄉繼續深耕",
+          "url": "https://www.cna.com.tw/news/aipl/202611280182.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:43:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "蔣萬安成功連任鞠躬感謝選民 支持者湧入總部喝采",
+          "url": "https://www.cna.com.tw/news/aipl/202611280181.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:27:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "花蓮縣長選舉拉鋸 游淑貞自行宣布當選、張峻要聲請驗票",
+          "url": "https://www.cna.com.tw/news/aipl/202611280173.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:27:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "花蓮縣長選舉 游淑貞自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280172.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:26:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "蔣萬安勝選連任哽咽致謝：未來4年加倍努力",
+          "url": "https://www.cna.com.tw/news/aipl/202611280171.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:16:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一選舉今（28）日揭曉，彰化縣有3名縣議員及1名鄉長候選人因涉案遭羈押，在看守所度過選戰，開票結果呈現兩樣情，國民黨籍彰化縣議長謝典霖、線西鄉長候選人黃漢皇雙雙高票...",
+          "title": "彰化4人看守所內拚選舉！ 謝典霖、黃漢皇雙雙高票當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656756"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 23,
+      "displayScore": 171.5446279649638,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 23,
+        "source_count": 2,
+        "base_score": 168.5446279649638,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 171.5446279649638,
+        "source_article_counts": {
+          "自由時報": 11,
+          "中央社": 12
+        },
+        "baseline_effective_articles": 4.584962500721156,
+        "opinionated_effective_articles": 4.459431618637297,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5217391304347826,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：23；來源數：2；分數：172；基準有效篇數：4.6；立場有效篇數：4.5；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e007",
+      "date": "2026-11-28",
+      "title": "蔣萬安連任成功 沈伯洋安慰小水滴「你們沒有輸」",
+      "summary": "九合一選戰結果大致底定，民進黨台北市長候選人沈伯洋自行宣布敗選，齊聚競總前的小水滴們一臉落寞。",
+      "detailSummary": "九合一選戰結果大致底定，民進黨台北市長候選人沈伯洋自行宣布敗選，齊聚競總前的小水滴們一臉落寞。對此，有網友指出，這次大選國民黨從2022年的14席降至11席，民進黨由5席增加到1...",
+      "fallbackSummary": "九合一選戰結果大致底定，民進黨台北市長候選人沈伯洋自行宣布敗選，齊聚競總前的小水滴們一臉落寞。",
+      "fallbackDetailSummary": "九合一選戰結果大致底定，民進黨台北市長候選人沈伯洋自行宣布敗選，齊聚競總前的小水滴們一臉落寞。對此，有網友指出，這次大選國民黨從2022年的14席降至11席，民進黨由5席增加到1...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656784"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280179.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7331/9907938"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:52:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選戰結果大致底定，民進黨台北市長候選人沈伯洋自行宣布敗選，齊聚競總前的小水滴們一臉落寞。對此，有網友指出，這次大選國民黨從2022年的14席降至11席，民進黨由5席增加到1...",
+          "title": "沈伯洋敗選小水滴難掩落寞！網曝全台藍綠席次：其實他已經贏了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656784"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "民進黨台北市長候選人沈伯洋選後，明（29日）將進行謝票行程，共分上、下午兩場，分別到中正萬華選區，以及大安文山選區，感謝支持者們惠賜神聖的一票。 沈伯洋競選團隊今晚間公布...",
+          "title": "謝謝小水滴的支持！沈伯洋明謝票車掃路線曝光",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656874"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:48:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台北市長選戰告一段落，掀起「洋流」的台北市長候選人沈伯洋最後仍不敵蔣萬安，晚間7時許宣布敗選。他也在臉書、Threads等社群感性分享自己的敗選感言，不到30分鐘累積破兩萬留言，...",
+          "title": "沈伯洋感性宣布敗選！PO文留言秒破萬 小水滴送暖：謝謝你、你很棒了",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656717"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:37:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "盧秀燕陪江啟臣宣布敗選 抱歉未競選成功",
+          "url": "https://www.cna.com.tw/news/aipl/202611280179.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:33:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "沈伯洋敗選 蔡英文探望：表現很好",
+          "url": "https://www.cna.com.tw/news/aipl/202611280177.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:20:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "賴清德",
+          "title": "沈伯洋稱敗選非航道終點 賴清德讚奇妙光榮旅程",
+          "url": "https://www.cna.com.tw/news/aipl/202611280170.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:54:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "北高大車拚",
+          "title": "蔣萬安連任成功 沈伯洋安慰小水滴「你們沒有輸」",
+          "url": "https://www.cna.com.tw/news/aipl/202611285006.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T19:24:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "台北市長蔣萬安連任看好，中國社會科學院台灣研究所研究員徐曉全今晚即時發文分析，反映選民更重視民生福祉，而非「抗中保台」訴求，選雙城論壇的存續與推進不會輕易受到台獨分裂勢力的衝擊。不過，文章也指出，沈伯洋與蔣萬安的得票差距並不大，意味著大陸爭取台灣民心的工作仍無法一蹴而就。",
+          "title": "蔣萬安領先沈伯洋 陸學者：雙城論壇存續不輕易受台獨勢力衝擊",
+          "url": "https://udn.com/news/story/7331/9907938"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 8,
+      "displayScore": 161.67970000576923,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 8,
+        "source_count": 3,
+        "base_score": 134.67970000576923,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 161.67970000576923,
+        "source_article_counts": {
+          "自由時報": 3,
+          "中央社": 4,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 3.0,
+        "opinionated_effective_articles": 3.584962500721156,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "中國"
+      ],
+      "selectionReason": "文章數：8；來源數：3；分數：162；基準有效篇數：3.0；立場有效篇數：3.6；跨類型加分：+16；命中重點字：中國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e003",
+      "date": "2026-11-28",
+      "title": "民眾黨逾30席議員 6議會成立黨團獲落地深耕機會",
+      "summary": "2026年九合一選舉落幕，台北市議會藍綠版圖異動，議會61席中，國民黨贏得28席、民進黨23席、民眾黨6席、新黨1席、社民黨1席，還有2名無黨籍當選人。",
+      "detailSummary": "2026年九合一選舉落幕，台北市議會藍綠版圖異動，議會61席中，國民黨贏得28席、民進黨23席、民眾黨6席、新黨1席、社民黨1席，還有2名無黨籍當選人。與上屆投票結果相比，國民...",
+      "fallbackSummary": "2026年九合一選舉落幕，台北市議會藍綠版圖異動，議會61席中，國民黨贏得28席、民進黨23席、民眾黨6席、新黨1席、社民黨1席，還有2名無黨籍當選人。",
+      "fallbackDetailSummary": "2026年九合一選舉落幕，台北市議會藍綠版圖異動，議會61席中，國民黨贏得28席、民進黨23席、民眾黨6席、新黨1席、社民黨1席，還有2名無黨籍當選人。與上屆投票結果相比，國民...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657011"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280239.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:55:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026年九合一選舉落幕，台北市議會藍綠版圖異動，議會61席中，國民黨贏得28席、民進黨23席、民眾黨6席、新黨1席、社民黨1席，還有2名無黨籍當選人。與上屆投票結果相比，國民...",
+          "title": "台北市議會版圖更動 國民黨28席、民進黨23席、民眾黨6席",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657011"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:34:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台東議會老將落選新秀突圍 將首次出現民進黨團",
+          "url": "https://www.cna.com.tw/news/aipl/202611280239.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:24:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "2026九合一選舉",
+          "title": "民眾黨逾30席議員 6議會成立黨團獲落地深耕機會",
+          "url": "https://www.cna.com.tw/news/aipl/202611280236.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:20:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "金門縣第9屆縣議員選舉結果揭曉，從政黨比例分析，國民黨從原來的7席銳減為4席，新進榜的台灣民眾黨1席，無黨籍由11席增加到13席，唯一的「綠地」民進黨仍保有「一席之地」。 ...",
+          "title": "金門縣議會大換血！ 民眾黨首度攻占1席 國民黨7席掉到4席",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656958"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:14:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "金門縣議員選舉 國民黨席次減少、民眾黨新人加入",
+          "url": "https://www.cna.com.tw/news/aipl/202611280234.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:14:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台東縣第21屆縣議員選舉開票結果出爐，全縣總計30席議員中，國民黨共奪下16席，維持議會過半的多數優勢；民主進步黨提名的3席全數當選，創下歷年最佳成績並成功跨越門檻，首度得以在...",
+          "title": "台東縣議員選舉國民黨拿過半席次 2藍營老將中箭落馬",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656970"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:12:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "花蓮縣議會泛藍過半 正副議長預料國民黨掌握",
+          "url": "https://www.cna.com.tw/news/aipl/202611280233.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:01:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "下屆嘉義縣議員選舉結果，37個席次民進黨當選21席，比這屆的18席成長3席，國民黨則從8席減為7席，無黨籍拿到9席減少2席。現任民進黨籍議長張明達與副議長陳怡岳都高票連任，應可...",
+          "title": "民進黨嘉義縣議員席次成長 張明達、陳怡岳可望連任正副議長",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656942"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:01:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台南市議員選舉無政黨過半 民眾黨首度搶下1席",
+          "url": "https://www.cna.com.tw/news/aipl/202611280231.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:57:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "民進黨大團結撼不動藍天 台東國民黨組織深入基層",
+          "url": "https://www.cna.com.tw/news/aipl/202611280227.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:54:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "高雄市議會綠營33席單獨過半 府會可望完全執政",
+          "url": "https://www.cna.com.tw/news/aipl/202611280226.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:53:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "宜蘭縣第21屆縣議員選舉結果出爐，總席次34席中，民進黨提名14席揮出全壘打躍升議會第一大黨，國民黨拿下12席、無黨籍7席、親民黨1席，藍綠均未單獨過半；其中爭取4連霸的國民黨...",
+          "title": "宜縣議員綠營14席全壘打躍升第一大黨 副議長陳漢鍾爆冷落馬",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656936"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:51:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "南投縣議員選舉揭曉，應選37席中，民進黨拿下8席，較上回選舉8席持平，國民黨則拿下13席，維持與上回同樣席次，至於民眾黨因簡千翔退黨，推出的吳淳祐也落選，在南投「掛零」面臨泡沫...",
+          "title": "南投議員選舉揭曉！綠8席、藍13席 白營「掛零」泡沫化",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656929"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:38:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "今年地方大選，藍白在多個縣市展開合作，然而竹北市選戰合作破局，呈現「三腳督」情勢，民進黨曾聖凱得票數大幅領先，國民黨吳旭智、民眾黨邱臣遠承認敗選。對此，民眾黨主席黃國昌今（...",
+          "title": "黃國昌：民眾黨在基隆、台北、新北跟國民黨合作 具體成果有目共睹",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656880"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:21:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "由於澎湖位處海島，人際關係層層疊疊異常緊密，因此基層選舉都是無黨居多，鮮少掛黨派旗幟上陣，所以今年以政黨推薦書參選，國民黨僅有3人、民進黨4人、民眾黨1人，與本屆澎湖縣議員席次...",
+          "title": "澎湖縣議會19席出爐！正副議長選戰提前開打 綠營4票成關鍵",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656805"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:56:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "百里侯攻防戰",
+          "title": "吳秀華延續國民黨台東執政 陳瑩：團結迎接立委選戰",
+          "url": "https://www.cna.com.tw/news/aipl/202611280162.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 16,
+      "displayScore": 155.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 16,
+        "source_count": 2,
+        "base_score": 152.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 155.0,
+        "source_article_counts": {
+          "自由時報": 8,
+          "中央社": 8
+        },
+        "baseline_effective_articles": 4.0,
+        "opinionated_effective_articles": 4.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：16；來源數：2；分數：155；基準有效篇數：4.0；立場有效篇數：4.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e005",
+      "date": "2026-11-28",
+      "title": "雲林縣長選舉開票完成 劉建國小贏張嘉郡173票",
+      "summary": "下屆雲林縣長選舉今（28）日下午4點開票，過程中民進黨雲林縣長候選人劉建國與國民黨候選人張嘉郡票數緊咬，差距互有領先，雙方支持者整顆心都懸著緊繃，有民眾說，從沒看開票從頭緊張到...",
+      "detailSummary": "下屆雲林縣長選舉今（28）日下午4點開票，過程中民進黨雲林縣長候選人劉建國與國民黨候選人張嘉郡票數緊咬，差距互有領先，雙方支持者整顆心都懸著緊繃，有民眾說，從沒看開票從頭緊張到...",
+      "fallbackSummary": "下屆雲林縣長選舉今（28）日下午4點開票，過程中民進黨雲林縣長候選人劉建國與國民黨候選人張嘉郡票數緊咬，差距互有領先，雙方支持者整顆心都懸著緊繃，有民眾說，從沒看開票從頭緊張到...",
+      "fallbackDetailSummary": "下屆雲林縣長選舉今（28）日下午4點開票，過程中民進黨雲林縣長候選人劉建國與國民黨候選人張嘉郡票數緊咬，差距互有領先，雙方支持者整顆心都懸著緊繃，有民眾說，從沒看開票從頭緊張到...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611285008.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657000"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:41:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "雲林縣長選舉開票完成 劉建國小贏張嘉郡173票",
+          "url": "https://www.cna.com.tw/news/aipl/202611285008.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:40:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "雲林縣長選舉 劉建國自行宣布當選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280241.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:32:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "下屆雲林縣長選舉今（28）日下午4點開票，過程中民進黨雲林縣長候選人劉建國與國民黨候選人張嘉郡票數緊咬，差距互有領先，雙方支持者整顆心都懸著緊繃，有民眾說，從沒看開票從頭緊張到...",
+          "title": "雲林藍天變綠地！山線逆轉海線優勢 劉建國險勝173票入主縣府",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657000"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿：21:11更新時間：21:59（更新內文）23:30（劉建國贏173票） 雲林縣長開票陷入激烈拉鋸戰，民進黨候選人劉建國、國民黨候選人張嘉郡2人差距在千...",
+          "title": "中選會最新數據！ 劉建國17萬8357票勝出 贏對手173票",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656721"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:54:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "宜蘭縣「藍天變綠地」，縣長選舉結果，民進黨林國漳獲得13萬1828票，以2萬3093票差距打敗國民黨吳宗憲的10萬8735票，林國漳以53.74%過半得票率為民進黨重新贏回失去...",
+          "title": "宜蘭藍天變綠地 林國漳得票率逾53％以2萬3千餘票差距贏回政權",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656940"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:40:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "上稿時間：16:20更新時間：22:40 2026年地方九合一大選投票稍早結束，各投開票所正陸續開票。本屆高雄市長選舉熱度極高，不僅全台民眾，甚至國際媒體都相當關心。高雄戰況目...",
+          "title": "高雄市長開票激戰中 賴瑞隆宣布當選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656389"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:05:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "宜蘭藍天再變綠地 林國漳承諾當全民縣長",
+          "url": "https://www.cna.com.tw/news/aipl/202611280199.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:48:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "竹縣藍天變綠地 鄭朝方竹北經驗爭取認同",
+          "url": "https://www.cna.com.tw/news/aipl/202611280183.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T20:34:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "深耕宜蘭30年 林國漳從律師成為百里侯",
+          "url": "https://www.cna.com.tw/news/aipl/202611280152.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 9,
+      "displayScore": 132.08241808752197,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 9,
+        "source_count": 2,
+        "base_score": 129.08241808752197,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 132.08241808752197,
+        "source_article_counts": {
+          "中央社": 5,
+          "自由時報": 4
+        },
+        "baseline_effective_articles": 3.321928094887362,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5555555555555556,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：9；來源數：2；分數：132；基準有效篇數：3.3；立場有效篇數：3.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e006",
+      "date": "2026-11-28",
+      "title": "李四川工程專業形象奏效 藍白合作成突圍勝選關鍵",
+      "summary": "新北地方公職人員選舉結果出爐，國民黨市長候選人李四川以112萬多票領先民進黨市長候選人蘇巧慧的105萬餘票，李領先6萬4925票，蘇則突破2010年前總統蔡英文競選新北市長的1...",
+      "detailSummary": "新北地方公職人員選舉結果出爐，國民黨市長候選人李四川以112萬多票領先民進黨市長候選人蘇巧慧的105萬餘票，李領先6萬4925票，蘇則突破2010年前總統蔡英文競選新北市長的1...",
+      "fallbackSummary": "新北地方公職人員選舉結果出爐，國民黨市長候選人李四川以112萬多票領先民進黨市長候選人蘇巧慧的105萬餘票，李領先6萬4925票，蘇則突破2010年前總統蔡英文競選新北市長的1...",
+      "fallbackDetailSummary": "新北地方公職人員選舉結果出爐，國民黨市長候選人李四川以112萬多票領先民進黨市長候選人蘇巧慧的105萬餘票，李領先6萬4925票，蘇則突破2010年前總統蔡英文競選新北市長的1...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280244.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656989"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:51:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "李四川雙和票倉大勝 蘇巧慧超越當年蔡英文新北市長得票數",
+          "url": "https://www.cna.com.tw/news/aipl/202611280244.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:50:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新北地方公職人員選舉結果出爐，國民黨市長候選人李四川以112萬多票領先民進黨市長候選人蘇巧慧的105萬餘票，李領先6萬4925票，蘇則突破2010年前總統蔡英文競選新北市長的1...",
+          "title": "李四川得票數贏蘇巧慧6.4萬票 蘇突破蔡英文昔日百萬票門檻",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656989"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:50:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新北市被視為今年九合一選舉的重中之重，民進黨新北市長候選人蘇巧慧與國民黨市長候選人李四川競選期間民調互有領先，蘇巧慧家族深陷曠世智能案未利益迴避爭議，「洋流」外溢效果有限，加上...",
+          "title": "快評》蘇巧慧雖敗猶榮！耕耘新北10年 不敵國民黨執政優勢",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657003"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:43:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "這次民進黨台北市長候選人沈伯洋雖落選，但有網友從相對搜尋熱度分析，認為沈伯洋行銷團隊在操作上表現出色，靠五招打品牌，行銷能做到這樣，足以當作一個案例反覆研究。 有網友在Th...",
+          "title": "沈伯洋雖敗猶榮！他分析搜尋熱度 大讚團隊5大行銷招數",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656621"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:49:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "李四川勝選承諾打拚 蘇巧慧允續為新北努力",
+          "url": "https://www.cna.com.tw/news/aipl/202611280221.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:23:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "國民黨新北市長候選人李四川競選總部在下午4點開票後，隨著與對手蘇巧慧的票數逐漸拉大，晚間支持者人數也愈聚愈多，約8點25分，台上宣布李四川的總票數超過100萬票時，台下支持者歡...",
+          "title": "競總歡聲雷動！李四川勝選再三感謝：明天起為更好新北努力",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656829"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:03:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "決戰在新北",
+          "title": "李四川工程專業形象奏效 藍白合作成突圍勝選關鍵",
+          "url": "https://www.cna.com.tw/news/aipl/202611280197.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:50:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "民進黨",
+          "title": "洋流帶起綠營氣勢 最強母雞沈伯洋雖敗猶榮",
+          "url": "https://www.cna.com.tw/news/aipl/202611280186.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:21:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新北市長選舉開票進度進入尾聲，落選的民進黨新北市長候選人蘇巧慧稍早上台發表選後感言，也展現風度向勝選的國民黨對手李四川致意、恭喜、感謝，她肯定對方是堅實的對手，砥礪她成為更...",
+          "title": "蘇巧慧發表落選感言致謝「堅實對手」李四川 再喊持續努力實踐大新北主體性",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656762"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 9,
+      "displayScore": 127.5754247590989,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 9,
+        "source_count": 2,
+        "base_score": 124.5754247590989,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 127.5754247590989,
+        "source_article_counts": {
+          "中央社": 4,
+          "自由時報": 5
+        },
+        "baseline_effective_articles": 3.0,
+        "opinionated_effective_articles": 3.321928094887362,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5555555555555556,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：9；來源數：2；分數：128；基準有效篇數：3.0；立場有效篇數：3.3；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e010",
+      "date": "2026-11-28",
+      "title": "廢除非核家園公投獲通過 鄭麗文：必須全面重啟核能",
+      "summary": "2026九合一大選合併「全國性公投第22案」，以廢除「非核家園」為主，今（28）日晚間開票已經通過25％門檻且同意票大於不同意票，該公投案已通過。",
+      "detailSummary": "2026九合一大選合併「全國性公投第22案」，以廢除「非核家園」為主，今（28）日晚間開票已經通過25％門檻且同意票大於不同意票，該公投案已通過。對此，行政院發言人李慧芝表示，...",
+      "fallbackSummary": "2026九合一大選合併「全國性公投第22案」，以廢除「非核家園」為主，今（28）日晚間開票已經通過25％門檻且同意票大於不同意票，該公投案已通過。",
+      "fallbackDetailSummary": "2026九合一大選合併「全國性公投第22案」，以廢除「非核家園」為主，今（28）日晚間開票已經通過25％門檻且同意票大於不同意票，該公投案已通過。對此，行政院發言人李慧芝表示，...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280211.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656790"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:26:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "國民黨",
+          "title": "廢除非核家園公投獲通過 鄭麗文：必須全面重啟核能",
+          "url": "https://www.cna.com.tw/news/aipl/202611280211.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T22:05:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "廢除非核家園公投通過 經部：核電議題依3原則審慎推動",
+          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:50:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "廢除非核家園公投",
+          "title": "廢除非核家園公投通過 政院：尊重並審慎因應核電議題",
+          "url": "https://www.cna.com.tw/news/aipl/202611280187.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:42:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026九合一大選合併「全國性公投第22案」，以廢除「非核家園」為主，今（28）日晚間開票已經通過25％門檻且同意票大於不同意票，該公投案已通過。對此，行政院發言人李慧芝表示，...",
+          "title": "核電公投通過 行政院：3原則審慎進行",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656790"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 4,
+      "displayScore": 87.86917501586544,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 2,
+        "base_score": 84.86917501586544,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 87.86917501586544,
+        "source_article_counts": {
+          "中央社": 3,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 2.584962500721156,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.75,
+        "dominant_source_penalty": 12.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：2；分數：88；基準有效篇數：2.6；立場有效篇數：1.0；跨類型加分：+16；單一來源占比75%扣分：-12",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e011",
+      "date": "2026-11-28",
+      "title": "外媒關注台灣選舉結果 聚焦民進黨表現與台北市長選戰",
+      "summary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、雲林縣、嘉義市，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+      "detailSummary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、雲林縣、嘉義市，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+      "fallbackSummary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、雲林縣、嘉義市，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+      "fallbackDetailSummary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、雲林縣、嘉義市，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657009"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611283001.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:56:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、雲林縣、嘉義市，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+          "title": "台中大變天！綠10 vs. 藍11 民進黨拿下中台灣以南「除這縣市」",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657009"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:48:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉結果晚間揭曉，民進黨翻轉中台灣，在22個縣市中，除了奪下「搖擺州」台中外，更斬獲新竹縣、宜蘭縣、彰化縣、嘉義市、雲林縣，並延續台南市、高雄市、嘉義縣、屏東縣執政共計拿...",
+          "title": "民進黨奪下「台中」搖擺州！10綠vs11藍 執政板塊翻轉",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656806"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:32:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 18:32更新時間 23:32（雲林劉建國險勝張嘉郡173票） 2026九合一大選今日（28）登場，投票已於下午4點截止，目前各地方投開票所正在開票中。本報在此為讀者...",
+          "title": "各地「百里侯」誰當家？ 22縣市結果出爐 藍11席vs綠10席！",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656490"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:02:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "2026九合一選舉",
+          "title": "外媒關注台灣選舉結果 聚焦民進黨表現與台北市長選戰",
+          "url": "https://www.cna.com.tw/news/aipl/202611283001.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 4,
+      "displayScore": 65.67970000576925,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 2,
+        "base_score": 62.67970000576925,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.67970000576925,
+        "source_article_counts": {
+          "自由時報": 3,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.584962500721156,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.75,
+        "dominant_source_penalty": 12.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：2；分數：66；基準有效篇數：1.0；立場有效篇數：2.6；跨類型加分：+16；單一來源占比75%扣分：-12",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e029",
+      "date": "2026-11-28",
+      "title": "8位區域立委當選縣市長 缺額3個月內須補選",
+      "summary": "首次上稿 22:01更新時間 23:30（雲林縣長由劉建國勝出、獲17萬8357票，張嘉郡17萬8184票，差173票） 今年共有19名朝野立委投入地方縣市首長選舉，隨著...",
+      "detailSummary": "首次上稿 22:01更新時間 23:30（雲林縣長由劉建國勝出、獲17萬8357票，張嘉郡17萬8184票，差173票） 今年共有19名朝野立委投入地方縣市首長選舉，隨著...",
+      "fallbackSummary": "首次上稿 22:01更新時間 23:30（雲林縣長由劉建國勝出、獲17萬8357票，張嘉郡17萬8184票，差173票） 今年共有19名朝野立委投入地方縣市首長選舉，隨著...",
+      "fallbackDetailSummary": "首次上稿 22:01更新時間 23:30（雲林縣長由劉建國勝出、獲17萬8357票，張嘉郡17萬8184票，差173票） 今年共有19名朝野立委投入地方縣市首長選舉，隨著...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280240.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656837"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:39:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "8位區域立委當選縣市長 缺額3個月內須補選",
+          "url": "https://www.cna.com.tw/news/aipl/202611280240.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T23:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 22:01更新時間 23:30（雲林縣長由劉建國勝出、獲17萬8357票，張嘉郡17萬8184票，差173票） 今年共有19名朝野立委投入地方縣市首長選舉，隨著...",
+          "title": "藍綠8區域立委選上縣市長 缺額將啟動補選",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656837"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e028",
+      "date": "2026-11-28",
+      "title": "何欣純送暖沈伯洋 喊話江啟臣中央地方攜手合作",
+      "summary": "國民黨籍台中市長候選人江啟臣今晚自行宣布敗選，輸給對手何欣純，正確選舉結果，以中央選舉委員會公告為準。",
+      "detailSummary": "國民黨籍台中市長候選人江啟臣今晚自行宣布敗選，輸給對手何欣純，正確選舉結果，以中央選舉委員會公告為準。但江啟臣連本命區豐原總得票數都不如對手，反觀何欣純在本命區太平大勝，勝負已...",
+      "fallbackSummary": "國民黨籍台中市長候選人江啟臣今晚自行宣布敗選，輸給對手何欣純，正確選舉結果，以中央選舉委員會公告為準。",
+      "fallbackDetailSummary": "國民黨籍台中市長候選人江啟臣今晚自行宣布敗選，輸給對手何欣純，正確選舉結果，以中央選舉委員會公告為準。但江啟臣連本命區豐原總得票數都不如對手，反觀何欣純在本命區太平大勝，勝負已...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611280216.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656779"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T22:39:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "桃中南風雲",
+          "title": "何欣純送暖沈伯洋 喊話江啟臣中央地方攜手合作",
+          "url": "https://www.cna.com.tw/news/aipl/202611280216.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T21:25:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "國民黨籍台中市長候選人江啟臣今晚自行宣布敗選，輸給對手何欣純，正確選舉結果，以中央選舉委員會公告為準。但江啟臣連本命區豐原總得票數都不如對手，反觀何欣純在本命區太平大勝，勝負已...",
+          "title": "台中變天！江啟臣連本命區豐原都小輸何欣純",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5656779"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e008",
+      "date": "2026-11-28",
+      "title": "烏克蘭雷射防空武器首傳戰果 擊落俄羅斯噴射無人機",
+      "summary": "烏克蘭日前攻擊停泊在利比亞港口的俄羅斯軍艦，引發部分歐洲盟友對戰事升級的疑慮。",
+      "detailSummary": "烏克蘭日前攻擊停泊在利比亞港口的俄羅斯軍艦，引發部分歐洲盟友對戰事升級的疑慮。烏國總統澤倫斯基日前表示，烏軍發動這類攻擊都會與盟友協調，遭義大利外交部長公開駁斥後，澤倫斯基27...",
+      "fallbackSummary": "烏克蘭日前攻擊停泊在利比亞港口的俄羅斯軍艦，引發部分歐洲盟友對戰事升級的疑慮。",
+      "fallbackDetailSummary": "烏克蘭日前攻擊停泊在利比亞港口的俄羅斯軍艦，引發部分歐洲盟友對戰事升級的疑慮。烏國總統澤倫斯基日前表示，烏軍發動這類攻擊都會與盟友協調，遭義大利外交部長公開駁斥後，澤倫斯基27...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656939"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280115.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T22:56:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "烏克蘭日前攻擊停泊在利比亞港口的俄羅斯軍艦，引發部分歐洲盟友對戰事升級的疑慮。烏國總統澤倫斯基日前表示，烏軍發動這類攻擊都會與盟友協調，遭義大利外交部長公開駁斥後，澤倫斯基27...",
+          "title": "遭義大利打臉 澤倫斯基認了：利比亞襲俄艦未先與歐洲協調",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656939"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T19:33:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "烏克蘭總統澤倫斯基表示，烏克蘭軍方在利比亞海軍基地擊沉一艘俄羅斯軍艦的行動，並未事先與歐洲盟友協調。 路透報導，澤倫斯基（Volodymyr Zelenskyy）昨天深夜表示，他與義大...",
+          "title": "烏克蘭擊沉利比亞俄艦 澤倫斯基：事先未與歐洲盟友協調",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656586"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T19:01:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "澤倫斯基：烏克蘭擊沉利比亞俄艦 未事先與歐盟友協調",
+          "url": "https://www.cna.com.tw/news/aopl/202611280115.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:59:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "最新戰況",
+          "title": "路透：俄羅斯船隊駛往利比亞途中折返 疑因軍艦遭烏克蘭擊沉",
+          "url": "https://www.cna.com.tw/news/aopl/202611280051.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T09:01:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "英國智庫「國際戰略研究所」（IISS）近日發布報告指出，俄羅斯針對歐洲的破壞行動不斷提升，1年增加了16%，且針對的是鐵路、機場、能源供應網絡等重要基礎設施，背後目的則是想削弱歐...",
+          "title": "俄羅斯對歐洲破壞行動不斷提升 英國智庫示警：想削弱對烏克蘭的支持",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5655997"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T06:43:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "烏克蘭海上無人艇11月22日在利比亞班加西港（Benghazi port）擊沉一艘俄羅斯護衛艦「水星號」（Merkury），引起世界關注。3名軍方人士透露，一支航向利比亞、載有軍...",
+          "title": "俄艦遭烏軍擊沉 航向利比亞的俄軍事貨運船隊聞訊折返",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5655975"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T06:25:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "烏克蘭雷射防空武器首傳戰果 擊落俄羅斯噴射無人機",
+          "url": "https://www.cna.com.tw/news/aopl/202611280008.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 7,
+      "displayScore": 115.86917501586544,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 7,
+        "source_count": 2,
+        "base_score": 112.86917501586544,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 115.86917501586544,
+        "source_article_counts": {
+          "自由時報": 4,
+          "中央社": 3
+        },
+        "baseline_effective_articles": 2.584962500721156,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5714285714285714,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：7；來源數：2；分數：116；基準有效篇數：2.6；立場有效篇數：3.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e020",
+      "date": "2026-11-28",
+      "title": "美國空軍雲端平台遭駭客入侵 恐危及大量軍事機密",
+      "summary": "美國政府與民間網路系統與資料庫近期頻頻傳出遭駭客入侵，知情人士透露，駭客入侵美國空軍最大的雲端運算平台，可能將危及大量敏感機密，涉及戰術、人員和後勤數據。",
+      "detailSummary": "美國政府與民間網路系統與資料庫近期頻頻傳出遭駭客入侵，知情人士透露，駭客入侵美國空軍最大的雲端運算平台，可能將危及大量敏感機密，涉及戰術、人員和後勤數據。 根據《路透》報導...",
+      "fallbackSummary": "美國政府與民間網路系統與資料庫近期頻頻傳出遭駭客入侵，知情人士透露，駭客入侵美國空軍最大的雲端運算平台，可能將危及大量敏感機密，涉及戰術、人員和後勤數據。",
+      "fallbackDetailSummary": "美國政府與民間網路系統與資料庫近期頻頻傳出遭駭客入侵，知情人士透露，駭客入侵美國空軍最大的雲端運算平台，可能將危及大量敏感機密，涉及戰術、人員和後勤數據。 根據《路透》報導...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280074.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5655976"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T15:01:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "美空軍雲端傳遭駭 五角大廈稱軍事網路系統安全",
+          "url": "https://www.cna.com.tw/news/aopl/202611280074.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T07:24:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國政府與民間網路系統與資料庫近期頻頻傳出遭駭客入侵，知情人士透露，駭客入侵美國空軍最大的雲端運算平台，可能將危及大量敏感機密，涉及戰術、人員和後勤數據。 根據《路透》報導...",
+          "title": "美國空軍雲端平台遭駭客入侵 恐危及大量軍事機密",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5655976"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e019",
+      "date": "2026-11-28",
+      "title": "美國航空2客機起飛前擦撞機翼 FAA擬調查",
+      "summary": "美國航空2架波音737客機，27日晚間在距離華府最近的隆納·雷根華盛頓國家機場準備起飛時，驚傳機翼發生擦撞事故，所幸沒有造成人員傷亡。",
+      "detailSummary": "美國航空2架波音737客機，27日晚間在距離華府最近的隆納·雷根華盛頓國家機場準備起飛時，驚傳機翼發生擦撞事故，所幸沒有造成人員傷亡。 據《CNN》報導，從航空交通管制無線...",
+      "fallbackSummary": "美國航空2架波音737客機，27日晚間在距離華府最近的隆納·雷根華盛頓國家機場準備起飛時，驚傳機翼發生擦撞事故，所幸沒有造成人員傷亡。",
+      "fallbackDetailSummary": "美國航空2架波音737客機，27日晚間在距離華府最近的隆納·雷根華盛頓國家機場準備起飛時，驚傳機翼發生擦撞事故，所幸沒有造成人員傷亡。 據《CNN》報導，從航空交通管制無線...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280078.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656125"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T15:59:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "美國航空2客機起飛前擦撞機翼 FAA擬調查",
+          "url": "https://www.cna.com.tw/news/aopl/202611280078.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:15:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國航空2架波音737客機，27日晚間在距離華府最近的隆納·雷根華盛頓國家機場準備起飛時，驚傳機翼發生擦撞事故，所幸沒有造成人員傷亡。 據《CNN》報導，從航空交通管制無線...",
+          "title": "美國航空2架客機 驚傳在華盛頓機場擦撞",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656125"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e012",
+      "date": "2026-11-28",
+      "title": "馬來西亞反貪腐團體冒雨遊行 籲暫緩前首相納吉居家服刑",
+      "summary": "馬來西亞前首相納吉（Najib Razak）獲准居家服刑後，訴求反貪腐及制度改革的公民團體今天在吉隆坡舉行集會遊行，要求...",
+      "detailSummary": "馬來西亞前首相納吉（Najib Razak）獲准居家服刑後，訴求反貪腐及制度改革的公民團體今天在吉隆坡舉行集會遊行，要求...",
+      "fallbackSummary": "馬來西亞前首相納吉（Najib Razak）獲准居家服刑後，訴求反貪腐及制度改革的公民團體今天在吉隆坡舉行集會遊行，要求...",
+      "fallbackDetailSummary": "馬來西亞前首相納吉（Najib Razak）獲准居家服刑後，訴求反貪腐及制度改革的公民團體今天在吉隆坡舉行集會遊行，要求...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/6809/9908195"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280178.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T21:50:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "馬來西亞前首相納吉（Najib Razak）獲准居家服刑後，訴求反貪腐及制度改革的公民團體今天在吉隆坡舉行集會遊行，要求...",
+          "title": "馬來西亞反貪腐團體冒雨遊行 籲暫緩前首相納吉居家服刑",
+          "url": "https://udn.com/news/story/6809/9908195"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T21:35:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "大馬反貪腐團體冒雨遊行 籲暫緩納吉居家服刑",
+          "url": "https://www.cna.com.tw/news/aopl/202611280178.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T19:09:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "馬來西亞通知駐馬代表處 將召開台馬經合會議",
+          "url": "https://www.cna.com.tw/news/aopl/202611280116.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 3,
+      "displayScore": 87.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 84.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 87.0,
+        "source_article_counts": {
+          "聯合新聞網": 1,
+          "中央社": 2
+        },
+        "baseline_effective_articles": 2.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：87；基準有效篇數：2.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e027",
+      "date": "2026-11-28",
+      "title": "凱特王妃抗癌紀錄片 真情流露打破王室矜持傳統",
+      "summary": "英國凱特王妃（Catherine, Princess of Wales）的抗癌紀錄片《Heal》將於29日在英國首播。",
+      "detailSummary": "英國凱特王妃（Catherine, Princess of Wales）的抗癌紀錄片《Heal》將於29日在英國首播。她在片中回憶，癌症治療期間曾一度意識時而清醒、時而模糊，在...",
+      "fallbackSummary": "英國凱特王妃（Catherine, Princess of Wales）的抗癌紀錄片《Heal》將於29日在英國首播。",
+      "fallbackDetailSummary": "英國凱特王妃（Catherine, Princess of Wales）的抗癌紀錄片《Heal》將於29日在英國首播。她在片中回憶，癌症治療期間曾一度意識時而清醒、時而模糊，在...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656276"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280045.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T13:25:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "英國凱特王妃（Catherine, Princess of Wales）的抗癌紀錄片《Heal》將於29日在英國首播。她在片中回憶，癌症治療期間曾一度意識時而清醒、時而模糊，在...",
+          "title": "凱特王妃聽見3子女聲音落淚！抗癌紀錄片憶病房無聲牽手",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656276"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:31:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "凱特王妃抗癌紀錄片 真情流露打破王室矜持傳統",
+          "url": "https://www.cna.com.tw/news/aopl/202611280045.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e022",
+      "date": "2026-11-28",
+      "title": "約30名菲律賓人疑被騙赴俄參戰 發影片向政府求救",
+      "summary": "一群菲律賓男子發布影片，自稱受聘赴俄羅斯從事民事工作，抵達後卻被要求接受軍事訓練，甚至可能被派往俄烏戰場。",
+      "detailSummary": "一群菲律賓男子發布影片，自稱受聘赴俄羅斯從事民事工作，抵達後卻被要求接受軍事訓練，甚至可能被派往俄烏戰場。菲律賓政府官員今天表示，正跨部會協調救人，並提醒民眾慎防求職陷阱。 一段多名菲...",
+      "fallbackSummary": "一群菲律賓男子發布影片，自稱受聘赴俄羅斯從事民事工作，抵達後卻被要求接受軍事訓練，甚至可能被派往俄烏戰場。",
+      "fallbackDetailSummary": "一群菲律賓男子發布影片，自稱受聘赴俄羅斯從事民事工作，抵達後卻被要求接受軍事訓練，甚至可能被派往俄烏戰場。菲律賓政府官員今天表示，正跨部會協調救人，並提醒民眾慎防求職陷阱。 一段多名菲...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656600"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280121.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T19:42:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "一群菲律賓男子發布影片，自稱受聘赴俄羅斯從事民事工作，抵達後卻被要求接受軍事訓練，甚至可能被派往俄烏戰場。菲律賓政府官員今天表示，正跨部會協調救人，並提醒民眾慎防求職陷阱。 一段多名菲...",
+          "title": "約30名菲律賓人疑被騙赴俄參戰 發影片向政府求救",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656600"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T19:21:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "約30名菲律賓人疑被騙赴俄參戰 發影片求救",
+          "url": "https://www.cna.com.tw/news/aopl/202611280121.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e018",
+      "date": "2026-11-28",
+      "title": "阿富汗炸藥倉庫爆炸 鄰近學校7死近百人受傷",
+      "summary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。",
+      "detailSummary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。 《路透》報導，神學士政權內...",
+      "fallbackSummary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。",
+      "fallbackDetailSummary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。 《路透》報導，神學士政權內...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656835"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280137.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T22:26:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "阿富汗神學士（Taliban）政權表示，該國東北部庫納爾省（Kunar）的一所學校附近今（28）日發生爆炸事件，造成7名學生死亡以及近百人受傷。 《路透》報導，神學士政權內...",
+          "title": "阿富汗炸藥倉庫爆炸 鄰近學校7死近百人受傷",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656835"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T20:02:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "阿富汗學校附近驚傳爆炸 至少7死近百傷",
+          "url": "https://www.cna.com.tw/news/aopl/202611280137.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e015",
+      "date": "2026-11-28",
+      "title": "力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅",
+      "summary": "川普押注AI帶動美國經濟，力促黃仁勳重掌輝達（NVIDIA），卻仍難說服選民和投資人。",
+      "detailSummary": "川普押注AI帶動美國經濟，力促黃仁勳重掌輝達（NVIDIA），卻仍難說服選民和投資人。華爾街日報指出，民眾擔心工作被取代，國會兩黨準備追查國安疑慮及政商往來；彭博則點出，政府介入雖一度提振股市，仍無法化解市場對龐大AI投資能否回本的疑問。",
+      "fallbackSummary": "川普押注AI帶動美國經濟，力促黃仁勳重掌輝達（NVIDIA），卻仍難說服選民和投資人。",
+      "fallbackDetailSummary": "川普押注AI帶動美國經濟，力促黃仁勳重掌輝達（NVIDIA），卻仍難說服選民和投資人。華爾街日報指出，民眾擔心工作被取代，國會兩黨準備追查國安疑慮及政商往來；彭博則點出，政府介入雖一度提振股市，仍無法化解市場對龐大AI投資能否回本的疑問。",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/125066/9907385"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T11:41:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "川普押注AI帶動美國經濟，力促黃仁勳重掌輝達（NVIDIA），卻仍難說服選民和投資人。華爾街日報指出，民眾擔心工作被取代，國會兩黨準備追查國安疑慮及政商往來；彭博則點出，政府介入雖一度提振股市，仍無法化解市場對龐大AI投資能否回本的疑問。",
+          "title": "川普救回黃仁勳 救得了AI信心？選民不買單 華爾街疑慮未解",
+          "url": "https://udn.com/news/story/125066/9907385"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T06:00:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "美國總統川普廿六日在佛州海湖莊園說，他已看到足夠資訊，顯示輝達執行長黃仁勳並非美國的安全威脅，「我認為，他絕對沒問題」。法新社提問川普，美國司法部聲稱，該部並未調查黃仁勳，那他如何能確定黃仁勳沒問題，川普答道，他相信黃仁勳沒問題是基於「我得到的資訊、非常多資訊」。",
+          "title": "力挺到底！川普：黃仁勳沒問題 他不是美國安全威脅",
+          "url": "https://udn.com/news/story/125066/9906760"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T02:41:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "美國總統川普27日在佛州海湖莊園說，他已看到足夠資訊，顯示輝達執行長黃仁勳並非美國安全威脅，對於預定12月4日出席台積電亞利桑那州晶圓廠擴建工程動土典禮，他表示，還沒想好是否邀黃仁勳同行，但很樂意帶黃仁勳去。",
+          "title": "台積美國擴廠典禮 川普：很樂意帶黃仁勳去",
+          "url": "https://udn.com/news/story/125066/9906798"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網"
+      ],
+      "articleCount": 3,
+      "displayScore": 55.67970000576925,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 1,
+        "base_score": -19.32029999423075,
+        "keyword_boost": 72.0,
+        "title_bonus": 3.0,
+        "score": 55.67970000576925,
+        "source_article_counts": {
+          "聯合新聞網": 3
+        },
+        "baseline_effective_articles": 0,
+        "opinionated_effective_articles": 2.584962500721156,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 24.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "國安",
+        "美國",
+        "台積電",
+        "AI"
+      ],
+      "selectionReason": "文章數：3；來源數：1；分數：56；基準有效篇數：0.0；立場有效篇數：2.6；純立場來源扣分：-24；單一來源占比100%扣分：-24；命中重點字：國安、美國、台積電、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e026",
+      "date": "2026-11-28",
+      "title": "前廣西自治區主席藍天立 收賄29億元遭判死緩",
+      "summary": "中國廣西壯族自治區政府前主席藍天立受賄案日前一審宣判，據陸媒報導，藍天立被判死刑，緩期2年執行；犯罪所得財物依法上繳國庫，受賄金額計人民幣5.87億餘元（約合新台幣29.25億元）。",
+      "detailSummary": "中國廣西壯族自治區政府前主席藍天立受賄案日前一審宣判，據陸媒報導，藍天立被判死刑，緩期2年執行；犯罪所得財物依法上繳國庫，受賄金額計人民幣5.87億餘元（約合新台幣29.25億元）。 ...",
+      "fallbackSummary": "中國廣西壯族自治區政府前主席藍天立受賄案日前一審宣判，據陸媒報導，藍天立被判死刑，緩期2年執行；犯罪所得財物依法上繳國庫，受賄金額計人民幣5.87億餘元（約合新台幣29.25億元）。",
+      "fallbackDetailSummary": "中國廣西壯族自治區政府前主席藍天立受賄案日前一審宣判，據陸媒報導，藍天立被判死刑，緩期2年執行；犯罪所得財物依法上繳國庫，受賄金額計人民幣5.87億餘元（約合新台幣29.25億元）。 ...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656626"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7331/9907207"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T20:07:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "中國廣西壯族自治區政府前主席藍天立受賄案日前一審宣判，據陸媒報導，藍天立被判死刑，緩期2年執行；犯罪所得財物依法上繳國庫，受賄金額計人民幣5.87億餘元（約合新台幣29.25億元）。 ...",
+          "title": "收賄近30億 前廣西政府主席藍天立判死緩",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5656626"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-11-28T10:24:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "中共反貪力度持續，2025年5月在廣西壯族自治區主席任上落馬的少數民族高官藍天立，昨日遭宣判死緩，主要是非法收受財物共計折合人民幣5.87億餘元（約合台幣29.07億元）。",
+          "title": "前廣西自治區主席藍天立 收賄29億元遭判死緩",
+          "url": "https://udn.com/news/story/7331/9907207"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "聯合新聞網"
+      ],
+      "articleCount": 2,
+      "displayScore": 35.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 8.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 35.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 24.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "中國"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：35；基準有效篇數：0.0；立場有效篇數：2.0；純立場來源扣分：-24；命中重點字：中國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e067",
+      "date": "2026-11-28",
+      "title": "美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+      "summary": "焦點：美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+      "detailSummary": "焦點：美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+      "fallbackSummary": "焦點：美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+      "fallbackDetailSummary": "焦點：美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202611280013.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-11-28T09:28:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "美軍擊癱試圖駛離伊朗商船 德黑蘭誓言突破美國封鎖",
+          "url": "https://www.cna.com.tw/news/aopl/202611280013.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 33.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 33.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：33；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e023",
+      "date": "2026-11-28",
+      "title": "法國預算赤字難減 標普下調主權信評展望至負面",
+      "summary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇…",
+      "detailSummary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇，恐讓政府削...",
+      "fallbackSummary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇…",
+      "fallbackDetailSummary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇，恐讓政府削...",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656061"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280012.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T10:14:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔財經頻道／綜合報導〕《路透》報導，國際信評機構「標準普爾」（S&P）維持法國A+主權信評不變，但將信評展望由「穩定」下調至「負面」，警告經濟成長疲弱、利息支出增加，加上政治分歧加劇，恐讓政府削...",
+          "title": "歐洲大國出事了！法國主權信評展望遭降至「負面」 原因曝光",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656061"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T08:54:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "法國預算赤字難減 標普下調主權信評展望至負面",
+          "url": "https://www.cna.com.tw/news/afe/202611280012.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e152",
+      "date": "2026-11-28",
+      "title": "不是台積電！美國專家點名2027年最想買的AI股是「它」",
+      "summary": "〔財經頻道／綜合報導〕人工智慧（AI）類股近期震盪加劇，輝達今年以來股價更下跌逾20％，不過，美國投資網站《The Motley Fool》專欄作家范佐（Ryan Vanzo）指出，…",
+      "detailSummary": "〔財經頻道／綜合報導〕人工智慧（AI）類股近期震盪加劇，輝達今年以來股價更下跌逾20％，不過，美國投資網站《The Motley Fool》專欄作家范佐（Ryan Vanzo）指出，市場不確定性...",
+      "fallbackSummary": "〔財經頻道／綜合報導〕人工智慧（AI）類股近期震盪加劇，輝達今年以來股價更下跌逾20％，不過，美國投資網站《The Motley Fool》專欄作家范佐（Ryan Vanzo）指出，…",
+      "fallbackDetailSummary": "〔財經頻道／綜合報導〕人工智慧（AI）類股近期震盪加劇，輝達今年以來股價更下跌逾20％，不過，美國投資網站《The Motley Fool》專欄作家范佐（Ryan Vanzo）指出，市場不確定性...",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656310"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T14:11:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔財經頻道／綜合報導〕人工智慧（AI）類股近期震盪加劇，輝達今年以來股價更下跌逾20％，不過，美國投資網站《The Motley Fool》專欄作家范佐（Ryan Vanzo）指出，市場不確定性...",
+          "title": "不是台積電！美國專家點名2027年最想買的AI股是「它」",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5656310"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報"
+      ],
+      "articleCount": 1,
+      "displayScore": 43.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": -32.0,
+        "keyword_boost": 72.0,
+        "title_bonus": 3.0,
+        "score": 43.0,
+        "source_article_counts": {
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 24.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "美國",
+        "台積電",
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：43；基準有效篇數：0.0；立場有效篇數：1.0；純立場來源扣分：-24；單一來源占比100%扣分：-24；命中重點字：美國、台積電、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e158",
+      "date": "2026-11-28",
+      "title": "OpenAI反告蘋果 控竊商業機密",
+      "summary": "焦點：OpenAI反告蘋果 控竊商業機密",
+      "detailSummary": "焦點：OpenAI反告蘋果 控竊商業機密",
+      "fallbackSummary": "焦點：OpenAI反告蘋果 控竊商業機密",
+      "fallbackDetailSummary": "焦點：OpenAI反告蘋果 控竊商業機密",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T09:31:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "OpenAI反告蘋果 控竊商業機密",
+          "url": "https://www.cna.com.tw/news/afe/202611280014.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 30.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 0.0,
+        "score": 30.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：30；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e110",
+      "date": "2026-11-28",
+      "title": "市場交投清淡 油價震盪收低",
+      "summary": "焦點：市場交投清淡 油價震盪收低",
+      "detailSummary": "焦點：市場交投清淡 油價震盪收低",
+      "fallbackSummary": "焦點：市場交投清淡 油價震盪收低",
+      "fallbackDetailSummary": "焦點：市場交投清淡 油價震盪收低",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202611280007.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-11-28T05:08:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "市場交投清淡 油價震盪收低",
+          "url": "https://www.cna.com.tw/news/afe/202611280007.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 6.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 0.0,
+        "score": 6.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：1；來源數：1；分數：6；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e004",
+      "date": "2026-11-28",
+      "title": "返鄉投票熱 雙鐵客運27日疏運較上屆選舉增近3成",
+      "summary": "投票結束，準備迎接周一上班日，明天將迎來第二波疏運高峰，雙鐵今天宣布再加開班次。",
+      "detailSummary": "投票結束，準備迎接周一上班日，明天將迎來第二波疏運高峰，雙鐵今天宣布再加開班次。因返回工作崗位疏運需求較彈性，預估擁擠狀況應返鄉投票時好些。",
+      "fallbackSummary": "投票結束，準備迎接周一上班日，明天將迎來第二波疏運高峰，雙鐵今天宣布再加開班次。",
+      "fallbackDetailSummary": "投票結束，準備迎接周一上班日，明天將迎來第二波疏運高峰，雙鐵今天宣布再加開班次。因返回工作崗位疏運需求較彈性，預估擁擠狀況應返鄉投票時好些。",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9907699"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611280081.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656248"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:25:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "投票結束，準備迎接周一上班日，明天將迎來第二波疏運高峰，雙鐵今天宣布再加開班次。因返回工作崗位疏運需求較彈性，預估擁擠狀況應返鄉投票時好些。",
+          "title": "看完開票準備返程 高鐵明加開8班自由座列車、台鐵加開西部區間快",
+          "url": "https://udn.com/news/story/7266/9907699"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T16:13:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "高鐵加強疏運返鄉投票人潮 29日加開8班全車自由座",
+          "url": "https://www.cna.com.tw/news/ahel/202611280081.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T14:52:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "選後返工免擠車 台鐵29日下午再加開一列次區間快助疏運",
+          "url": "https://www.cna.com.tw/news/ahel/202611280073.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T14:46:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "選舉日返鄉投票車潮多，雲林縣虎尾鎮學府路上，一輛休旅車的後車廂，後車門雖有關上，卻露出兩條腿，還穿著牛仔褲和拖鞋，沿途兩腿搖搖晃晃，看了很嚇人，昨晚有人將畫面貼網，引來不少網友留言「是命案？快報警！」，警方今天循線找到車主，一問才知是人太多，才讓一人坐後車廂；但此舉已違法，將依法告發。",
+          "title": "驚！休旅車後車廂露出兩條腿 返鄉投票車潮多雲林出現怪車",
+          "url": "https://udn.com/news/story/7320/9907617"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T13:05:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "今（28日）為9合1大選暨公投，許多民眾返鄉投票，昨日為疏運高峰，交通部今統計，高鐵疏運32.1萬人次、台鐵84.8萬人次、國道客運18.4萬人次、國內空運1.6萬人次、國內海...",
+          "title": "返鄉投票踴躍 雙鐵及國道客運較2022選舉運量成長28％",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656248"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T11:38:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "返鄉投票熱 雙鐵客運27日疏運較上屆選舉增近3成",
+          "url": "https://www.cna.com.tw/news/ahel/202611280046.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T10:56:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "9合1大選暨全國性公投今（28日）正式登場，預估今年選舉人潮眾多，台灣高鐵公司鑑於旅客訂票踴躍，昨日首度增開17班延收車次並接近完售創紀錄，今日也首度在週六中午12點前，加開多...",
+          "title": "選舉疏運高鐵 今加開8班自由座列車",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656114"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T10:38:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "2026年九合一地方選舉今日（28日）上午8點開始投票，高鐵持續湧現返鄉投票人潮，高鐵今上午9點起至11點於南港、台北、板橋等3車站實施「自由座閘門管制」，採「開放12分鐘，管制...",
+          "title": "返鄉投票！高鐵人潮湧現 3車站今早實施「自由座閘門管制」",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656100"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T10:30:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "高鐵南港台北板橋站 上午9時至11時自由座進站管制",
+          "url": "https://www.cna.com.tw/news/ahel/202611280027.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T08:53:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "高雄捷運配合高鐵加班車延長營運階段，今凌晨加開3班接駁車，限R16左營站上車，其他車站僅能出站，高捷統計共搭載908返鄉人次。 高捷說明，11月28日凌晨加開紅線雙向...",
+          "title": "高捷今晨加開3班紅眼接駁車 共搭載908返鄉人次",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656006"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔記者林曉雲／台北報導〕「返鄉這一票，青年很重要！」台灣青年民主協會（青民協）發起「這一票，回家」青年民主返鄉列車募資計畫，近三千人響應，募得一二四萬七四一七元，開出廿六條返鄉路線，另提供離島交通費補助。理事長楊姿穎表示，預計協助約一一〇〇名青年以一二八元返鄉投票。 青民協昨於台北車站舉行發車",
+          "title": "青民協募資 助1100名青年返鄉投票",
+          "url": "https://news.ltn.com.tw/news/life/paper/1780148"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網",
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 11,
+      "displayScore": 151.5754247590989,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 11,
+        "source_count": 3,
+        "base_score": 148.5754247590989,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 151.5754247590989,
+        "source_article_counts": {
+          "聯合新聞網": 2,
+          "中央社": 4,
+          "自由時報": 5
+        },
+        "baseline_effective_articles": 3.0,
+        "opinionated_effective_articles": 5.321928094887362,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.45454545454545453,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：11；來源數：3；分數：152；基準有效篇數：3.0；立場有效篇數：5.3；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e009",
+      "date": "2026-11-28",
+      "title": "誤將公投票帶出場 台中8旬翁「自首」仍被移送偵辦",
+      "summary": "今日投票日各地天氣晴朗，台中市一名82歲范姓老翁，今早到后里區投票後誤將公投票攜出，主動告訴投票所人員，遭警方帶回偵訊並請示檢察官後，全案將依涉嫌違反公投法相關規定，移送台中地...",
+      "detailSummary": "今日投票日各地天氣晴朗，台中市一名82歲范姓老翁，今早到后里區投票後誤將公投票攜出，主動告訴投票所人員，遭警方帶回偵訊並請示檢察官後，全案將依涉嫌違反公投法相關規定，移送台中地...",
+      "fallbackSummary": "今日投票日各地天氣晴朗，台中市一名82歲范姓老翁，今早到后里區投票後誤將公投票攜出，主動告訴投票所人員，遭警方帶回偵訊並請示檢察官後，全案將依涉嫌違反公投法相關規定，移送台中地...",
+      "fallbackDetailSummary": "今日投票日各地天氣晴朗，台中市一名82歲范姓老翁，今早到后里區投票後誤將公投票攜出，主動告訴投票所人員，遭警方帶回偵訊並請示檢察官後，全案將依涉嫌違反公投法相關規定，移送台中地...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656330"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202611280050.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T14:43:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "今日投票日各地天氣晴朗，台中市一名82歲范姓老翁，今早到后里區投票後誤將公投票攜出，主動告訴投票所人員，遭警方帶回偵訊並請示檢察官後，全案將依涉嫌違反公投法相關規定，移送台中地...",
+          "title": "誤將公投票帶出場 台中8旬翁「自首」仍被移送偵辦",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656330"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T12:05:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "今天是九合一選舉投票日，但台北市接連傳出撕毀選票的事件。今天早上1名8旬吳姓老翁，前往天母國小的投票所投票時，他因為年事已高、不熟悉投票流程，在圈選處圈選許久未果，居然氣得當場...",
+          "title": "不熟投票流程 北市8旬翁竟氣得撕毀選票",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5656195"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T11:58:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "北市上午兩起撕毀選票案 警依法函送裁罰",
+          "url": "https://www.cna.com.tw/news/asoc/202611280050.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T11:15:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "花蓮玉里鎮男子疑自認廢票撕毀選票 警方將函請選委會裁處",
+          "url": "https://www.cna.com.tw/news/asoc/202611280044.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 4,
+      "displayScore": 95.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 2,
+        "base_score": 92.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 95.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 2
+        },
+        "baseline_effective_articles": 2.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：2；分數：95；基準有效篇數：2.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e014",
+      "date": "2026-11-28",
+      "title": "乾空氣南下明恐跌破12度 下週暖熱白天飆3字頭",
+      "summary": "氣象專家指出，今（28）日乾空氣南下，各地轉晴，入夜後輻射冷卻發威，明晨低溫恐降至12度以下。",
+      "detailSummary": "氣象專家指出，今（28）日乾空氣南下，各地轉晴，入夜後輻射冷卻發威，明晨低溫恐降至12度以下。不過下週受高壓影響，各地晴朗穩定，白天「暖陽如春」，高溫預估將升至30度以上，日夜溫...",
+      "fallbackSummary": "氣象專家指出，今（28）日乾空氣南下，各地轉晴，入夜後輻射冷卻發威，明晨低溫恐降至12度以下。",
+      "fallbackDetailSummary": "氣象專家指出，今（28）日乾空氣南下，各地轉晴，入夜後輻射冷卻發威，明晨低溫恐降至12度以下。不過下週受高壓影響，各地晴朗穩定，白天「暖陽如春」，高溫預估將升至30度以上，日夜溫...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611280092.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5655986"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:13:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "29日各地大多晴到多雲 30日白天起漸回暖",
+          "url": "https://www.cna.com.tw/news/ahel/202611280092.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T08:38:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "投票日各地晴朗 吳德榮：29日晨平地最低溫跌破12度",
+          "url": "https://www.cna.com.tw/news/ahel/202611280011.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T08:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "氣象專家指出，今（28）日乾空氣南下，各地轉晴，入夜後輻射冷卻發威，明晨低溫恐降至12度以下。不過下週受高壓影響，各地晴朗穩定，白天「暖陽如春」，高溫預估將升至30度以上，日夜溫...",
+          "title": "乾空氣南下明恐跌破12度 下週暖熱白天飆3字頭",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5655986"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 3,
+      "displayScore": 87.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 84.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 87.0,
+        "source_article_counts": {
+          "中央社": 2,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 2.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：87；基準有效篇數：2.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e013",
+      "date": "2026-11-28",
+      "title": "屏檢跨海查獲「北高南屏」選舉賭盤 羈押大組頭",
+      "summary": "今年地方九合一選舉激烈，各路地下賭盤多！",
+      "detailSummary": "今年地方九合一選舉激烈，各路地下賭盤多！屏東地檢署強力掃蕩，日前在離島琉球鄉破獲一起以台北、台南、高雄及屏東等四縣市首長選舉結果為標的之地下賭盤，先羈押蔡姓小組頭後，昨（27）...",
+      "fallbackSummary": "今年地方九合一選舉激烈，各路地下賭盤多！",
+      "fallbackDetailSummary": "今年地方九合一選舉激烈，各路地下賭盤多！屏東地檢署強力掃蕩，日前在離島琉球鄉破獲一起以台北、台南、高雄及屏東等四縣市首長選舉結果為標的之地下賭盤，先羈押蔡姓小組頭後，昨（27）...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5655993"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202611280002.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T08:20:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "今年地方九合一選舉激烈，各路地下賭盤多！屏東地檢署強力掃蕩，日前在離島琉球鄉破獲一起以台北、台南、高雄及屏東等四縣市首長選舉結果為標的之地下賭盤，先羈押蔡姓小組頭後，昨（27）...",
+          "title": "屏檢跨海查獲「北高南屏」選舉賭盤 羈押大組頭",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5655993"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "起訴14人、集團成員江俊任求刑５年最重 〔記者王定傳／新北報導〕境外博弈網站「1xBET」開設今年地方大選選舉賭盤，以投票日為開盤時間，並由男子于天俊等十四人利用個人、公司帳戶擔任出入金管道，再透過領現轉交、購買虛擬貨幣USDT製造金流斷點，經查入金與提領規模逾五．三億元。新北地檢署昨依違反公職人",
+          "title": "境外選舉賭盤 金流逾5億",
+          "url": "https://news.ltn.com.tw/news/society/paper/1780162"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T00:35:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "屏檢查獲選舉賭盤每注1萬元 2組頭遭收押",
+          "url": "https://www.cna.com.tw/news/asoc/202611280002.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 3,
+      "displayScore": 73.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 70.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 73.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：73；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e021",
+      "date": "2026-11-28",
+      "title": "繼續凍漲！ 中油：下周油價不調整",
+      "summary": "中油28日宣布，下周國內汽、柴油價格維持不調漲。",
+      "detailSummary": "中油28日宣布，下周國內汽、柴油價格維持不調漲。自30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不變，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+      "fallbackSummary": "中油28日宣布，下周國內汽、柴油價格維持不調漲。",
+      "fallbackDetailSummary": "中油28日宣布，下周國內汽、柴油價格維持不調漲。自30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不變，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7266/9907774"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:18:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "中油28日宣布，下周國內汽、柴油價格維持不調漲。自30日凌晨零時起至12月6日晚上12時止，汽、柴油價格維持不變，分別為92無鉛汽油每公升31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。",
+          "title": "繼續凍漲！ 中油：下周油價不調整",
+          "url": "https://udn.com/news/story/7266/9907774"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:11:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "中油30日起汽柴油價格不調整",
+          "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 62.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 0.0,
+        "score": 62.0,
+        "source_article_counts": {
+          "聯合新聞網": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：62；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e055",
+      "date": "2026-11-28",
+      "title": "諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+      "summary": "焦點：諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+      "detailSummary": "焦點：諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+      "fallbackSummary": "焦點：諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+      "fallbackDetailSummary": "焦點：諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611280067.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T14:11:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+          "url": "https://www.cna.com.tw/news/ahel/202611280067.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 33.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 33.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：33；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e017",
+      "date": "2026-11-28",
+      "title": "高雄某教會附設投開票所驚傳墜樓 男大生送醫急救",
+      "summary": "九合一選舉今（28日）結果出爐，選票數字揭曉，也牽動支持者不同情緒。",
+      "detailSummary": "九合一選舉今（28日）結果出爐，選票數字揭曉，也牽動支持者不同情緒。台中爽文國中投開票所前，牆面印刷的一段文字「沒有收拾殘局的能力，就別放縱自己的情緒」，原本提醒青少年面對情緒...",
+      "fallbackSummary": "九合一選舉今（28日）結果出爐，選票數字揭曉，也牽動支持者不同情緒。",
+      "fallbackDetailSummary": "九合一選舉今（28日）結果出爐，選票數字揭曉，也牽動支持者不同情緒。台中爽文國中投開票所前，牆面印刷的一段文字「沒有收拾殘局的能力，就別放縱自己的情緒」，原本提醒青少年面對情緒...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656515"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7320/9907663"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T17:59:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉今（28日）結果出爐，選票數字揭曉，也牽動支持者不同情緒。台中爽文國中投開票所前，牆面印刷的一段文字「沒有收拾殘局的能力，就別放縱自己的情緒」，原本提醒青少年面對情緒...",
+          "title": "「無法收拾殘局 就別放縱情緒」 台中投開票所小語發人深省",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5656515"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T15:52:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "高雄市新興區七賢一路某教會設投開票所，今天下午卻發生墜樓事故，1名就讀大學一年級的男生自樓上掉落，撞及採光罩墜落地面，令往來民眾吃驚。正服投票所守望勤務的員警發現，立即通報119搶救，將他送往高醫急救中。",
+          "title": "高雄某教會附設投開票所驚傳墜樓 男大生送醫急救",
+          "url": "https://udn.com/news/story/7320/9907663"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "聯合新聞網"
+      ],
+      "articleCount": 2,
+      "displayScore": 11.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 8.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 11.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 24.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：11；基準有效篇數：0.0；立場有效篇數：2.0；純立場來源扣分：-24",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e135",
+      "date": "2026-11-28",
+      "title": "北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+      "summary": "焦點：北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+      "detailSummary": "焦點：北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+      "fallbackSummary": "焦點：北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+      "fallbackDetailSummary": "焦點：北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202611280077.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T15:57:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "北竿幽靈人口介選案 檢方約談22犯嫌5人交保",
+          "url": "https://www.cna.com.tw/news/asoc/202611280077.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 9.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 9.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：1；來源數：1；分數：9；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e094",
+      "date": "2026-11-28",
+      "title": "摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+      "summary": "焦點：摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+      "detailSummary": "焦點：摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+      "fallbackSummary": "焦點：摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+      "fallbackDetailSummary": "焦點：摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611280020.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T10:04:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "摩斯漢堡遭惡意網攻 安心食品啟動資安事件應變",
+          "url": "https://www.cna.com.tw/news/ahel/202611280020.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 9.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 9.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：1；來源數：1；分數：9；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-11-28-e090",
+      "date": "2026-11-28",
+      "title": "早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+      "summary": "焦點：早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+      "detailSummary": "焦點：早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+      "fallbackSummary": "焦點：早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+      "fallbackDetailSummary": "焦點：早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202611285001.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-11-28T07:28:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "早安世界》主計總處上修全年經濟成長預估值至13.28% 創近半世紀以來新高",
+          "url": "https://www.cna.com.tw/news/ahel/202611285001.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 9.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 9.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：1；來源數：1；分數：9；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    }
+  ]
+}
