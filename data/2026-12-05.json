@@ -1,0 +1,3897 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-08T07:29:40+08:00",
+  "digest_markdown": "",
+  "categoryLabels": {
+    "taiwan": "台灣／公共議題",
+    "world": "國際",
+    "finance": "財經／市場",
+    "tech_ai": "科技／AI",
+    "society_life": "社會／生活"
+  },
+  "categories": [
+    {
+      "key": "taiwan",
+      "label": "台灣／公共議題"
+    },
+    {
+      "key": "world",
+      "label": "國際"
+    },
+    {
+      "key": "finance",
+      "label": "財經／市場"
+    },
+    {
+      "key": "tech_ai",
+      "label": "科技／AI"
+    },
+    {
+      "key": "society_life",
+      "label": "社會／生活"
+    }
+  ],
+  "source_status": [
+    {
+      "category": "finance",
+      "collected_at": "2026-12-06T07:01:20.116116+08:00",
+      "date": "2026-12-05",
+      "items": 79,
+      "label": "財經／市場",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-12-05/finance.jsonl",
+      "published_date_filter": "2026-12-05",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:11.630958+08:00",
+          "found": 23,
+          "kept": 12,
+          "name": "中央社財經",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/afe.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:12.314464+08:00",
+          "found": 100,
+          "kept": 66,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/business"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:17.654536+08:00",
+          "found": 32,
+          "kept": 1,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6644"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:19.651231+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/10"
+        }
+      ],
+      "file": "finance.status.json"
+    },
+    {
+      "category": "society_life",
+      "collected_at": "2026-12-06T07:01:39.043498+08:00",
+      "date": "2026-12-05",
+      "items": 317,
+      "label": "社會／生活",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-12-05/society_life.jsonl",
+      "published_date_filter": "2026-12-05",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:24.500627+08:00",
+          "found": 40,
+          "kept": 12,
+          "name": "中央社社會",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/asoc.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:24.924897+08:00",
+          "found": 60,
+          "kept": 26,
+          "name": "中央社生活",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/ahel.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:25.337454+08:00",
+          "found": 240,
+          "kept": 168,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/life"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:28.683286+08:00",
+          "found": 100,
+          "kept": 66,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/society"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:29.633553+08:00",
+          "found": 30,
+          "kept": 12,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6639"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:31.666319+08:00",
+          "found": 49,
+          "kept": 17,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6649"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:34.691418+08:00",
+          "found": 40,
+          "kept": 16,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/11195"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:37.498302+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/5"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:37.829161+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/7"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:38.155742+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/12"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:38.595283+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/3"
+        }
+      ],
+      "file": "society_life.status.json"
+    },
+    {
+      "category": "taiwan",
+      "collected_at": "2026-12-06T07:01:07.608109+08:00",
+      "date": "2026-12-05",
+      "items": 163,
+      "label": "台灣／公共議題",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-12-05/taiwan.jsonl",
+      "published_date_filter": "2026-12-05",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:00:58.481008+08:00",
+          "found": 60,
+          "kept": 21,
+          "name": "中央社政治",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/aipl.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:00:59.652531+08:00",
+          "found": 180,
+          "kept": 118,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/politics"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:01.718119+08:00",
+          "found": 30,
+          "kept": 11,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6638"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:03.871265+08:00",
+          "found": 21,
+          "kept": 13,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/6640"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:06.024649+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/1"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:06.552129+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/11"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:07.124864+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/9"
+        }
+      ],
+      "file": "taiwan.status.json"
+    },
+    {
+      "category": "tech_ai",
+      "collected_at": "2026-12-06T07:01:24.499974+08:00",
+      "date": "2026-12-05",
+      "items": 15,
+      "label": "科技／AI",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-12-05/tech_ai.jsonl",
+      "published_date_filter": "2026-12-05",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:20.116768+08:00",
+          "found": 39,
+          "kept": 3,
+          "name": "中央社科技",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/ait.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:20.489980+08:00",
+          "found": 12,
+          "kept": 11,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://3c.ltn.com.tw/"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:21.015659+08:00",
+          "found": 15,
+          "kept": 0,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://tech.udn.com/tech/cate/123454"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:21.575365+08:00",
+          "found": 15,
+          "kept": 1,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://tech.udn.com/tech/cate/123153"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:24.008488+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/6"
+        }
+      ],
+      "file": "tech_ai.status.json"
+    },
+    {
+      "category": "world",
+      "collected_at": "2026-12-06T07:01:11.630339+08:00",
+      "date": "2026-12-05",
+      "items": 106,
+      "label": "國際",
+      "output": "/home/atmjin/.hermes/archive/news/daily/2026-12-05/world.jsonl",
+      "published_date_filter": "2026-12-05",
+      "sources": [
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:07.608759+08:00",
+          "found": 100,
+          "kept": 60,
+          "name": "中央社國際",
+          "ok": true,
+          "url": "https://www.cna.com.tw/list/aopl.aspx"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:08.166599+08:00",
+          "found": 80,
+          "kept": 39,
+          "name": "自由時報",
+          "ok": true,
+          "url": "https://news.ltn.com.tw/list/breakingnews/world"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:09.107263+08:00",
+          "found": 38,
+          "kept": 7,
+          "name": "聯合新聞網",
+          "ok": true,
+          "url": "https://udn.com/news/cate/2/7225"
+        },
+        {
+          "error": null,
+          "fetched_at": "2026-12-06T07:01:11.225047+08:00",
+          "found": 0,
+          "kept": 0,
+          "name": "公視新聞",
+          "ok": true,
+          "url": "https://news.pts.org.tw/category/4"
+        }
+      ],
+      "file": "world.status.json"
+    }
+  ],
+  "selection": {
+    "candidateEventCount": 189,
+    "displayedCardCount": 36,
+    "hiddenCardCount": 153,
+    "categoryCounts": {
+      "finance": 4,
+      "world": 10,
+      "society_life": 10,
+      "taiwan": 10,
+      "tech_ai": 2
+    },
+    "policy": {
+      "maxEventCards": 36,
+      "defaultCategoryLimit": 10,
+      "categoryLimits": {
+        "taiwan": 10,
+        "world": 10,
+        "finance": 4,
+        "tech_ai": 4,
+        "society_life": 10
+      },
+      "mutedKeywords": [
+        "今彩539",
+        "大樂透",
+        "威力彩",
+        "雙贏彩",
+        "彩券",
+        "星座運勢"
+      ],
+      "interestKeywords": [
+        "國防",
+        "國安",
+        "中國",
+        "美國",
+        "台海",
+        "台積電",
+        "半導體",
+        "AI",
+        "央行",
+        "物價"
+      ],
+      "keywordBoostPoints": 24,
+      "maxKeywordBoostsPerEvent": 3,
+      "excludedTitlePatterns": [
+        "今彩539",
+        "大樂透",
+        "威力彩",
+        "雙贏彩",
+        "彩券",
+        "星座運勢"
+      ],
+      "sourceWeighting": {
+        "enabled": true,
+        "baselineSources": [
+          "中央社",
+          "公視新聞"
+        ],
+        "opinionatedSources": [
+          "自由時報",
+          "聯合新聞網"
+        ],
+        "baselineEffectiveArticlePoints": 22.0,
+        "opinionatedEffectiveArticlePoints": 8.0,
+        "otherEffectiveArticlePoints": 18.0,
+        "sourceCountPoints": 8.0,
+        "crossTypeBonus": 16.0,
+        "baselinePairBonus": 12.0,
+        "opinionatedOnlyPenalty": 24.0,
+        "dominantSourcePenalties": [
+          {
+            "ratio": 0.85,
+            "penalty": 24.0
+          },
+          {
+            "ratio": 0.7,
+            "penalty": 12.0
+          }
+        ]
+      }
+    }
+  },
+  "pinned": [],
+  "cards": [
+    {
+      "id": "2026-12-05-e009",
+      "date": "2026-12-05",
+      "title": "11度「不副署」阻止1兆支出 卓榮泰說明心路歷程",
+      "summary": "從去（2025）年12月15日「財劃法」不副署以來，行政院長卓榮泰昨再度不副署普發2萬元的特別條例，卓榮泰今（5）日在臉書貼文表示，依據「憲法」第37條，已經11次執行了行政院...",
+      "detailSummary": "從去（2025）年12月15日「財劃法」不副署以來，行政院長卓榮泰昨再度不副署普發2萬元的特別條例，卓榮泰今（5）日在臉書貼文表示，依據「憲法」第37條，已經11次執行了行政院...",
+      "fallbackSummary": "從去（2025）年12月15日「財劃法」不副署以來，行政院長卓榮泰昨再度不副署普發2萬元的特別條例，卓榮泰今（5）日在臉書貼文表示，依據「憲法」第37條，已經11次執行了行政院...",
+      "fallbackDetailSummary": "從去（2025）年12月15日「財劃法」不副署以來，行政院長卓榮泰昨再度不副署普發2萬元的特別條例，卓榮泰今（5）日在臉書貼文表示，依據「憲法」第37條，已經11次執行了行政院...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663801"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050087.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T12:44:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "從去（2025）年12月15日「財劃法」不副署以來，行政院長卓榮泰昨再度不副署普發2萬元的特別條例，卓榮泰今（5）日在臉書貼文表示，依據「憲法」第37條，已經11次執行了行政院...",
+          "title": "11度「不副署」阻止1兆支出 卓榮泰說明心路歷程",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663801"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T12:29:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "卓榮泰：11度執行不副署權力 已阻止立院違憲支出1兆元",
+          "url": "https://www.cna.com.tw/news/aipl/202612050087.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T10:51:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "立法院國民黨團強勢通過普發現金2萬元的「全民共享經濟成果及穩定民生特別條例」，行政院長卓榮泰宣布不副署。國民黨準新北市長李四川今（5）日受訪表示，在野三讀通過的法案若都用不副署...",
+          "title": "卓揆不副署普發2萬 李四川：在野法案若都不副署閹割不必補選、立院可廢掉",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663687"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔記者陳政宇、羅國嘉／台北報導〕立法院國民黨團於九合一選前強勢通過普發現金兩萬元的「全民共享經濟成果及穩定民生特別條例」，行政院昨宣布不副署。閣揆卓榮泰在立法院表示，除了捍衛憲法權力分立基本原則，更重要的是維護財政紀律，國家預算由行政院編製、立法院審議，「不能亂了這個角色，或是對換這個角色」。",
+          "title": "普發2萬 政院不副署 卓揆：國家預算由政院編製、立院審議",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1781090"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "福利政策秉持「不舉債」等三原則 〔記者鍾麗華、陳政宇、許詠晴／台北報導〕立院國民黨團在選前強勢通過普發兩萬元的「全民共享經濟成果及穩定民生特別條例」，行政院長卓榮泰昨宣布不副署。政院強調，已規劃AI紅利全民共享每人普發一萬元，並納入明年度總預算，只要立法院如期通過，民眾就能在農曆年前領到不用舉債的",
+          "title": "明年總預算 政院籲立院速審 過年前可普發1萬",
+          "url": "https://news.ltn.com.tw/news/politics/paper/1781065"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 5,
+      "displayScore": 93.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 5,
+        "source_count": 2,
+        "base_score": 66.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 93.0,
+        "source_article_counts": {
+          "自由時報": 4,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.8,
+        "dominant_source_penalty": 12.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：5；來源數：2；分數：93；基準有效篇數：1.0；立場有效篇數：3.0；跨類型加分：+16；單一來源占比80%扣分：-12；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e034",
+      "date": "2026-12-05",
+      "title": "獨／面對中共「戴維斯窗口」 國防部證實明年擴大教召",
+      "summary": "面對美軍將領曾提出2027年中共具備攻台能力的「戴維斯窗口」主張，國軍明年教召方式備受矚目。",
+      "detailSummary": "面對美軍將領曾提出2027年中共具備攻台能力的「戴維斯窗口」主張，國軍明年教召方式備受矚目。國防部日前將慣例於12月1日開放的116年度召集查詢系統，延後至9日公布，傳出明年教召員額未定、可能在7月漢光實兵操演擴大教召、甚至延長至20天的傳聞。國防部澄清，明年教召流路及人數確實將增加，但7月份並無試行教召20天的規劃。",
+      "fallbackSummary": "面對美軍將領曾提出2027年中共具備攻台能力的「戴維斯窗口」主張，國軍明年教召方式備受矚目。",
+      "fallbackDetailSummary": "面對美軍將領曾提出2027年中共具備攻台能力的「戴維斯窗口」主張，國軍明年教召方式備受矚目。國防部日前將慣例於12月1日開放的116年度召集查詢系統，延後至9日公布，傳出明年教召員額未定、可能在7月漢光實兵操演擴大教召、甚至延長至20天的傳聞。國防部澄清，明年教召流路及人數確實將增加，但7月份並無試行教召20天的規劃。",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050204.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/10930/9922026"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T19:39:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "國防部：明年教召12/9開放上網查詢 無試行20天規劃",
+          "url": "https://www.cna.com.tw/news/aipl/202612050204.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T13:26:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "面對美軍將領曾提出2027年中共具備攻台能力的「戴維斯窗口」主張，國軍明年教召方式備受矚目。國防部日前將慣例於12月1日開放的116年度召集查詢系統，延後至9日公布，傳出明年教召員額未定、可能在7月漢光實兵操演擴大教召、甚至延長至20天的傳聞。國防部澄清，明年教召流路及人數確實將增加，但7月份並無試行教召20天的規劃。",
+          "title": "獨／面對中共「戴維斯窗口」 國防部證實明年擴大教召",
+          "url": "https://udn.com/news/story/10930/9922026"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "國防"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：國防",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e012",
+      "date": "2026-12-05",
+      "title": "盧秀燕出席陸官校友會活動 喊捍衛中華民國、反台獨",
+      "summary": "即將卸任的台中市長盧秀燕今避談是否選總統，她痛批，國家內部有人蠢蠢欲動希望改變國家、改變現狀，「有人想要借殼上市」，穿戴著中華民國的衣服、帽子、拿著中華民國的旗號，卻在搞台獨，...",
+      "detailSummary": "即將卸任的台中市長盧秀燕今避談是否選總統，她痛批，國家內部有人蠢蠢欲動希望改變國家、改變現狀，「有人想要借殼上市」，穿戴著中華民國的衣服、帽子、拿著中華民國的旗號，卻在搞台獨，...",
+      "fallbackSummary": "即將卸任的台中市長盧秀燕今避談是否選總統，她痛批，國家內部有人蠢蠢欲動希望改變國家、改變現狀，「有人想要借殼上市」，穿戴著中華民國的衣服、帽子、拿著中華民國的旗號，卻在搞台獨，...",
+      "fallbackDetailSummary": "即將卸任的台中市長盧秀燕今避談是否選總統，她痛批，國家內部有人蠢蠢欲動希望改變國家、改變現狀，「有人想要借殼上市」，穿戴著中華民國的衣服、帽子、拿著中華民國的旗號，卻在搞台獨，...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664208"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050156.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/6656/9922211"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T20:02:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "即將卸任的台中市長盧秀燕今避談是否選總統，她痛批，國家內部有人蠢蠢欲動希望改變國家、改變現狀，「有人想要借殼上市」，穿戴著中華民國的衣服、帽子、拿著中華民國的旗號，卻在搞台獨，...",
+          "title": "批「有人想借殼上市」 盧秀燕喊反台獨是一生職志",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664208"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T16:49:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "盧秀燕出席陸官校友會活動 喊捍衛中華民國、反台獨",
+          "url": "https://www.cna.com.tw/news/aipl/202612050156.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T16:18:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "陸軍專科班校友會會員大會今日在台中舉行，國民黨主席鄭麗文及台中市長盧秀燕均受邀出席，不過兩人未碰面更未同台，被問到為何不同台，盧秀燕全程微笑僅說謝謝，鄭麗文則忙著跟旁人寒暄...",
+          "title": "后不見后？盧秀燕、鄭麗文出席台中活動 一提前、一遲到避同台",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664000"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T15:45:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "台中市長盧秀燕今出席陸官校友總會大會，數百名校友與眷屬起立鼓掌，齊聲高喊「盧秀燕加油」。盧秀燕以軍眷子弟身分致詞時說，有人想要借殼上市，穿著中華民國的衣服、戴著中華民國帽子，拿著中華民國的旗號，卻在搞台獨，完全不考慮國家的安全與兩岸的和平。捍衛中華民國、反台獨，就是她一生當中最重要的工作跟職志。",
+          "title": "有人想「借殼上市」搞台獨 盧秀燕：捍衛中華民國、反台獨一生職志",
+          "url": "https://udn.com/news/story/6656/9922211"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 4,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 3,
+        "base_score": 86.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：3；分數：89；基準有效篇數：1.0；立場有效篇數：3.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e018",
+      "date": "2026-12-05",
+      "title": "賴總統：民主無回頭路 團結一心才能守住民主防線",
+      "summary": "總統賴清德5日參加「2026世界人權日典禮」，他指出，「民主沒有回頭路，人權也沒有局外人」，並再次強調，實踐民主不是製造事端，強化自我防衛與民主的韌性也不是製造事端，是台灣...",
+      "detailSummary": "總統賴清德5日參加「2026世界人權日典禮」，他指出，「民主沒有回頭路，人權也沒有局外人」，並再次強調，實踐民主不是製造事端，強化自我防衛與民主的韌性也不是製造事端，是台灣...",
+      "fallbackSummary": "總統賴清德5日參加「2026世界人權日典禮」，他指出，「民主沒有回頭路，人權也沒有局外人」，並再次強調，實踐民主不是製造事端，強化自我防衛與民主的韌性也不是製造事端，是台灣...",
+      "fallbackDetailSummary": "總統賴清德5日參加「2026世界人權日典禮」，他指出，「民主沒有回頭路，人權也沒有局外人」，並再次強調，實踐民主不是製造事端，強化自我防衛與民主的韌性也不是製造事端，是台灣...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050096.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663786"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7314/9921912"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T13:03:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "賴總統：民主無回頭路 團結一心才能守住民主防線",
+          "url": "https://www.cna.com.tw/news/aipl/202612050096.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T12:43:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "總統賴清德5日參加「2026世界人權日典禮」，他指出，「民主沒有回頭路，人權也沒有局外人」，並再次強調，實踐民主不是製造事端，強化自我防衛與民主的韌性也不是製造事端，是台灣...",
+          "title": "世界人權日 賴清德：民主沒有回頭路、人權沒有局外人",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663786"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T12:15:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "文化部今天在白色恐怖景美紀念園區舉辦「2026年世界人權日」典禮，賴清德總統出席時表示，他要代表國家對威權時期的受難者及家屬致上最深的敬意，感謝大家的付出與犧牲，台灣今天的民主是一代又一代人付出、青春、自由甚至生命所爭取來的，他身為總統一定會確保國家的主權，持續深化台灣的自由與民主，繼續努力讓人權得到更好的保障。",
+          "title": "影／世界人權日典禮 賴總統：努力確保國家主權與民主自由",
+          "url": "https://udn.com/news/story/7314/9921912"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報",
+        "聯合新聞網"
+      ],
+      "articleCount": 3,
+      "displayScore": 81.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 3,
+        "base_score": 78.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 81.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.3333333333333333,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：3；分數：81；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e025",
+      "date": "2026-12-05",
+      "title": "傳盧秀燕北中設辦公室 藍委籲黨內太陽及早表態勿失先機",
+      "summary": "九合一選舉落幕，台中市長盧秀燕動向備受關注。",
+      "detailSummary": "九合一選舉落幕，台中市長盧秀燕動向備受關注。前國民黨立委陳學聖昨指「盧秀燕選2028不會改變」，並透露她已在台北、台中設立辦公室；盧秀燕今（5日）低調回應，更稱未來的動向會...",
+      "fallbackSummary": "九合一選舉落幕，台中市長盧秀燕動向備受關注。",
+      "fallbackDetailSummary": "九合一選舉落幕，台中市長盧秀燕動向備受關注。前國民黨立委陳學聖昨指「盧秀燕選2028不會改變」，並透露她已在台北、台中設立辦公室；盧秀燕今（5日）低調回應，更稱未來的動向會...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050208.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664049"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T20:05:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "傳盧秀燕北中設辦公室 藍委籲黨內太陽及早表態勿失先機",
+          "url": "https://www.cna.com.tw/news/aipl/202612050208.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T17:04:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉落幕，台中市長盧秀燕動向備受關注。前國民黨立委陳學聖昨指「盧秀燕選2028不會改變」，並透露她已在台北、台中設立辦公室；盧秀燕今（5日）低調回應，更稱未來的動向會...",
+          "title": "傳盧秀燕北、中設辦公室備戰2028 王鴻薇籲大佬盡早明確表態",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664049"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T11:07:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉落幕，國民黨台中市長候選人江啟臣接棒盧秀燕失利，外界關注盧秀燕未來動向。前國民黨立委陳學聖昨（4）日於廣播節目專訪指出，「盧秀燕選2028不會改變」，並透露盧在台...",
+          "title": "傳北、中已設辦公室備戰2028 盧秀燕未否認：下一步以後再報告",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663701"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 3,
+      "displayScore": 73.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 70.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 73.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 2
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：73；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e021",
+      "date": "2026-12-05",
+      "title": "盧秀燕談路線檢討：眼前最大問題是要不要藍白合",
+      "summary": "九合一選舉剛落幕，國民黨掉了五個縣市的地方執政權，尤其以台中市「藍天變綠地」最受矚目，藍營的台中市長盧秀燕交棒給江啟臣時「掉棒」，引起黨內檢討聲；對此，盧秀燕今天（5日）受...",
+      "detailSummary": "九合一選舉剛落幕，國民黨掉了五個縣市的地方執政權，尤其以台中市「藍天變綠地」最受矚目，藍營的台中市長盧秀燕交棒給江啟臣時「掉棒」，引起黨內檢討聲；對此，盧秀燕今天（5日）受...",
+      "fallbackSummary": "九合一選舉剛落幕，國民黨掉了五個縣市的地方執政權，尤其以台中市「藍天變綠地」最受矚目，藍營的台中市長盧秀燕交棒給江啟臣時「掉棒」，引起黨內檢討聲；對此，盧秀燕今天（5日）受...",
+      "fallbackDetailSummary": "九合一選舉剛落幕，國民黨掉了五個縣市的地方執政權，尤其以台中市「藍天變綠地」最受矚目，藍營的台中市長盧秀燕交棒給江啟臣時「掉棒」，引起黨內檢討聲；對此，盧秀燕今天（5日）受...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050090.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663722"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T12:42:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "盧秀燕談路線檢討：眼前最大問題是要不要藍白合",
+          "url": "https://www.cna.com.tw/news/aipl/202612050090.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T11:52:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉剛落幕，國民黨掉了五個縣市的地方執政權，尤其以台中市「藍天變綠地」最受矚目，藍營的台中市長盧秀燕交棒給江啟臣時「掉棒」，引起黨內檢討聲；對此，盧秀燕今天（5日）受...",
+          "title": "盧秀燕：立委補選與2028大選 藍白合或不合應趕快確立",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663722"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T10:37:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "媒體人吳靜怡指出，朝野在2028大選前皆面臨考驗，國民黨需思考國家路線如何與全球產業變革接軌，民進黨則需回應如何在深化台美合作的同時，確保核心技術、優質就業及產業投資留在台灣。吳...",
+          "title": "科技戰略牽動選票！吳靜怡：國民黨路線若不改藍白合也難執政",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663654"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 3,
+      "displayScore": 73.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 70.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 73.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 2
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：73；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e041",
+      "date": "2026-12-05",
+      "title": "國中生拿大聲公邀逛攤 賴總統欣然參與笑回「換我考你」",
+      "summary": "總統賴清德5日赴國家人權博物館參加「2026世界人權日」活動，離去前遇到園遊會攤位「兒童文化研究社」小朋友拿著大聲公向他喊話，吸引賴清德停下腳步，依照小朋友的要求，也拿起大聲公...",
+      "detailSummary": "總統賴清德5日赴國家人權博物館參加「2026世界人權日」活動，離去前遇到園遊會攤位「兒童文化研究社」小朋友拿著大聲公向他喊話，吸引賴清德停下腳步，依照小朋友的要求，也拿起大聲公...",
+      "fallbackSummary": "總統賴清德5日赴國家人權博物館參加「2026世界人權日」活動，離去前遇到園遊會攤位「兒童文化研究社」小朋友拿著大聲公向他喊話，吸引賴清德停下腳步，依照小朋友的要求，也拿起大聲公...",
+      "fallbackDetailSummary": "總統賴清德5日赴國家人權博物館參加「2026世界人權日」活動，離去前遇到園遊會攤位「兒童文化研究社」小朋友拿著大聲公向他喊話，吸引賴清德停下腳步，依照小朋友的要求，也拿起大聲公...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050174.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663814"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T17:11:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "國中生拿大聲公邀逛攤 賴總統欣然參與笑回「換我考你」",
+          "url": "https://www.cna.com.tw/news/aipl/202612050174.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T13:07:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "總統賴清德5日赴國家人權博物館參加「2026世界人權日」活動，離去前遇到園遊會攤位「兒童文化研究社」小朋友拿著大聲公向他喊話，吸引賴清德停下腳步，依照小朋友的要求，也拿起大聲公...",
+          "title": "國中生大聲公喊話成功攔路！ 賴清德接力連講10分鐘停不下來",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663814"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e040",
+      "date": "2026-12-05",
+      "title": "外交官回憶錄特展 林佳龍：大時代縮影傳承經驗",
+      "summary": "外交部長林佳龍昨（4）日出席「書脊上的家國—外交官回憶錄暨相關著作書展」開幕典禮，與前外交部長林永樂、李大維共同為特展剪綵揭幕。",
+      "detailSummary": "外交部長林佳龍昨（4）日出席「書脊上的家國—外交官回憶錄暨相關著作書展」開幕典禮，與前外交部長林永樂、李大維共同為特展剪綵揭幕。適逢外交學院即將迎來成立60週年，林佳龍今（5）...",
+      "fallbackSummary": "外交部長林佳龍昨（4）日出席「書脊上的家國—外交官回憶錄暨相關著作書展」開幕典禮，與前外交部長林永樂、李大維共同為特展剪綵揭幕。",
+      "fallbackDetailSummary": "外交部長林佳龍昨（4）日出席「書脊上的家國—外交官回憶錄暨相關著作書展」開幕典禮，與前外交部長林永樂、李大維共同為特展剪綵揭幕。適逢外交學院即將迎來成立60週年，林佳龍今（5）...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050153.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663887"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T16:36:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "外交官回憶錄特展 林佳龍：大時代縮影傳承經驗",
+          "url": "https://www.cna.com.tw/news/aipl/202612050153.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T14:34:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "外交部長林佳龍昨（4）日出席「書脊上的家國—外交官回憶錄暨相關著作書展」開幕典禮，與前外交部長林永樂、李大維共同為特展剪綵揭幕。適逢外交學院即將迎來成立60週年，林佳龍今（5）...",
+          "title": "「書脊上的家國」特展 林佳龍：盼外交官生命故事傳承外交史",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663887"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e035",
+      "date": "2026-12-05",
+      "title": "獨家》賴清德選後整軍 擬辦新科縣市長策略營、邀選將餐敘",
+      "summary": "九合一選舉戰鼓甫歇，民進黨以立委補選為首要任務，迅速整軍、強化組織戰力。",
+      "detailSummary": "九合一選舉戰鼓甫歇，民進黨以立委補選為首要任務，迅速整軍、強化組織戰力。據掌握，兼任民進黨主席的總統賴清德近日規劃，將邀集民進黨縣市長當選人舉行策略營座談，另擬邀黨籍縣市長候選...",
+      "fallbackSummary": "九合一選舉戰鼓甫歇，民進黨以立委補選為首要任務，迅速整軍、強化組織戰力。",
+      "fallbackDetailSummary": "九合一選舉戰鼓甫歇，民進黨以立委補選為首要任務，迅速整軍、強化組織戰力。據掌握，兼任民進黨主席的總統賴清德近日規劃，將邀集民進黨縣市長當選人舉行策略營座談，另擬邀黨籍縣市長候選...",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050048.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663573"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T10:41:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "賴總統選後整軍 策勵營助新科首長兌現政見",
+          "url": "https://www.cna.com.tw/news/aipl/202612050048.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T08:04:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "九合一選舉戰鼓甫歇，民進黨以立委補選為首要任務，迅速整軍、強化組織戰力。據掌握，兼任民進黨主席的總統賴清德近日規劃，將邀集民進黨縣市長當選人舉行策略營座談，另擬邀黨籍縣市長候選...",
+          "title": "獨家》賴清德選後整軍 擬辦新科縣市長策略營、邀選將餐敘",
+          "url": "https://news.ltn.com.tw/news/politics/breakingnews/5663573"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e026",
+      "date": "2026-12-05",
+      "title": "關指部義務役營內違規直播 第六軍團將依規懲處",
+      "summary": "網路社群平台近期流傳有國軍士兵，在營區內使用海外版抖音TikTok和疑似大陸女主播直播連線，引爆資安疑慮。",
+      "detailSummary": "網路社群平台近期流傳有國軍士兵，在營區內使用海外版抖音TikTok和疑似大陸女主播直播連線，引爆資安疑慮。陸軍六軍團指出，涉案的是關指部義務役士兵，軍方已經啟動調查，將依調查結果，依相關規定懲處。",
+      "fallbackSummary": "網路社群平台近期流傳有國軍士兵，在營區內使用海外版抖音TikTok和疑似大陸女主播直播連線，引爆資安疑慮。",
+      "fallbackDetailSummary": "網路社群平台近期流傳有國軍士兵，在營區內使用海外版抖音TikTok和疑似大陸女主播直播連線，引爆資安疑慮。陸軍六軍團指出，涉案的是關指部義務役士兵，軍方已經啟動調查，將依調查結果，依相關規定懲處。",
+      "why": "",
+      "category": "taiwan",
+      "categoryLabel": "台灣／公共議題",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050161.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/10930/9922090"
+        }
+      ],
+      "articles": [
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T17:05:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "關指部義務役營內違規直播 第六軍團將依規懲處",
+          "url": "https://www.cna.com.tw/news/aipl/202612050161.aspx"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T13:57:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "網路社群平台近期流傳有國軍士兵，在營區內使用海外版抖音TikTok和疑似大陸女主播直播連線，引爆資安疑慮。陸軍六軍團指出，涉案的是關指部義務役士兵，軍方已經啟動調查，將依調查結果，依相關規定懲處。",
+          "title": "傳義務役士兵營內TikTok連線陸女主播 陸軍要查處了",
+          "url": "https://udn.com/news/story/10930/9922090"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e002",
+      "date": "2026-12-05",
+      "title": "黃仁勳眾院作證逐字稿出爐 回答「我不記得」138次",
+      "summary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）近日經歷美國國會11小時馬拉松式閉門聽證會拷問，不但被逼問與被懷疑是中國間諜的Megaspeed前高層黃樂，發生過幾次...",
+      "detailSummary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）近日經歷美國國會11小時馬拉松式閉門聽證會拷問，不但被逼問與被懷疑是中國間諜的Megaspeed前高層黃樂，發生過幾次...",
+      "fallbackSummary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）近日經歷美國國會11小時馬拉松式閉門聽證會拷問，不但被逼問與被懷疑是中國間諜的Megaspeed前高層黃樂，發生過幾次...",
+      "fallbackDetailSummary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）近日經歷美國國會11小時馬拉松式閉門聽證會拷問，不但被逼問與被懷疑是中國間諜的Megaspeed前高層黃樂，發生過幾次...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664030"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050045.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T17:24:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）近日經歷美國國會11小時馬拉松式閉門聽證會拷問，不但被逼問與被懷疑是中國間諜的Megaspeed前高層黃樂，發生過幾次...",
+          "title": "聽證會坦言是自己先主動！黃仁勳與黃樂「色色地點」再曝光",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664030"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T11:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "輝達執行長黃仁勳本週出席國會兩院的閉門約談與聽證會，遭到兩黨議員全面圍剿。對此，美國聖湯瑪斯大學國際研究講座教授葉耀元發文分析指出，美國國會高調要求黃仁勳針對外遇對象疑似中國間諜...",
+          "title": "黃仁勳赴國會聽證會 學者揭美方真正盤算",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663633"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T10:28:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "黃仁勳稱主動向黃樂示好 坦言對方有機會接觸含輝達資訊手機電腦",
+          "url": "https://www.cna.com.tw/news/aopl/202612050045.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T10:19:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "黃仁勳婚外情",
+          "title": "黃仁勳國會約談逐字稿 稱赴台約40次未曾聽聞中國在台間諜活動",
+          "url": "https://www.cna.com.tw/news/aopl/202612050042.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T10:12:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "黃仁勳婚外情",
+          "title": "黃仁勳眾院作證逐字稿253頁 揭隨川普訪中後曾見黃樂",
+          "url": "https://www.cna.com.tw/news/aopl/202612050035.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T09:33:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "黃仁勳稱曾攜個人裝置訪中 未考慮遭監控問題",
+          "url": "https://www.cna.com.tw/news/aopl/202612050028.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T08:45:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "黃仁勳眾院作證逐字稿出爐 回答「我不記得」138次",
+          "url": "https://www.cna.com.tw/news/aopl/202612050024.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T08:12:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "黃仁勳婚外情",
+          "title": "黃仁勳閉門作證近12小時 美眾院將公布逐字稿",
+          "url": "https://www.cna.com.tw/news/aopl/202612050017.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T07:35:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "黃仁勳婚外情",
+          "title": "美眾院情報委員會主席：黃仁勳10日將出席閉門聽證會",
+          "url": "https://www.cna.com.tw/news/aopl/202612050015.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T06:31:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "黃仁勳醜聞延燒 輝達將延後向美國SEC提交季度財報",
+          "url": "https://www.cna.com.tw/news/aopl/202612053002.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 10,
+      "displayScore": 175.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 10,
+        "source_count": 2,
+        "base_score": 124.0,
+        "keyword_boost": 48.0,
+        "title_bonus": 3.0,
+        "score": 175.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 8
+        },
+        "baseline_effective_articles": 4.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.8,
+        "dominant_source_penalty": 12.0
+      },
+      "matchedInterestKeywords": [
+        "中國",
+        "美國"
+      ],
+      "selectionReason": "文章數：10；來源數：2；分數：175；基準有效篇數：4.0；立場有效篇數：2.0；跨類型加分：+16；單一來源占比80%扣分：-12；命中重點字：中國、美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e015",
+      "date": "2026-12-05",
+      "title": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
+      "summary": "〔財經頻道／綜合報導〕台積電亞利桑那州廠第5期工程在美國時間4日舉行動土典禮，美國總統川普親自出席，多位科技業大咖也到場共襄盛舉。",
+      "detailSummary": "〔財經頻道／綜合報導〕台積電亞利桑那州廠第5期工程在美國時間4日舉行動土典禮，美國總統川普親自出席，多位科技業大咖也到場共襄盛舉。超微（AMD）執行長蘇姿丰在社群平台X分享現場照片，除了祝賀台積...",
+      "fallbackSummary": "〔財經頻道／綜合報導〕台積電亞利桑那州廠第5期工程在美國時間4日舉行動土典禮，美國總統川普親自出席，多位科技業大咖也到場共襄盛舉。",
+      "fallbackDetailSummary": "〔財經頻道／綜合報導〕台積電亞利桑那州廠第5期工程在美國時間4日舉行動土典禮，美國總統川普親自出席，多位科技業大咖也到場共襄盛舉。超微（AMD）執行長蘇姿丰在社群平台X分享現場照片，除了祝賀台積...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663912"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T17:37:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台積電美擴廠動土 魏哲家幽默要客戶向在場設備製造商要產能",
+          "url": "https://www.cna.com.tw/news/aopl/202612050180.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T15:00:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔財經頻道／綜合報導〕台積電亞利桑那州廠第5期工程在美國時間4日舉行動土典禮，美國總統川普親自出席，多位科技業大咖也到場共襄盛舉。超微（AMD）執行長蘇姿丰在社群平台X分享現場照片，除了祝賀台積...",
+          "title": "台積電美國新廠動工！蘇姿丰曬魏哲家同框照 大讚合作成果",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663912"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T13:51:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔財經頻道／綜合報導〕台積電於美國時間4日舉行亞利桑那州第五座晶圓廠（Fab 21 P5）動土典禮，由於目前全球正迎AI資料中心擴張潮，引發記憶體晶片全球短缺，台積電董事長暨總裁魏哲家致詞在致詞...",
+          "title": "魏哲家好幽默！連點3大設備商高層「台積電晶圓不夠去找他們要」 讓全場笑翻",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663797"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T10:15:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普首訪台積電美國廠 讚美國史上規模最大工業投資案",
+          "url": "https://www.cna.com.tw/news/aopl/202612050037.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 4,
+      "displayScore": 167.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 2,
+        "base_score": 92.0,
+        "keyword_boost": 72.0,
+        "title_bonus": 3.0,
+        "score": 167.0,
+        "source_article_counts": {
+          "中央社": 2,
+          "自由時報": 2
+        },
+        "baseline_effective_articles": 2.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國",
+        "台積電",
+        "AI"
+      ],
+      "selectionReason": "文章數：4；來源數：2；分數：167；基準有效篇數：2.0；立場有效篇數：2.0；跨類型加分：+16；命中重點字：美國、台積電、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e016",
+      "date": "2026-12-05",
+      "title": "川普前國安顧問波頓遭判6個月徒刑 川普稱罪有應得",
+      "summary": "美國總統川普表示，聯合國大使瓦爾茲（Mike Waltz）將出任下一位白宮新聞秘書。",
+      "detailSummary": "美國總統川普表示，聯合國大使瓦爾茲（Mike Waltz）將出任下一位白宮新聞秘書。瓦爾茲去年因不慎將一名記者加入通訊軟體Signal上討論打擊青年運動（Houthi）叛軍的敏感群組對話，離...",
+      "fallbackSummary": "美國總統川普表示，聯合國大使瓦爾茲（Mike Waltz）將出任下一位白宮新聞秘書。",
+      "fallbackDetailSummary": "美國總統川普表示，聯合國大使瓦爾茲（Mike Waltz）將出任下一位白宮新聞秘書。瓦爾茲去年因不慎將一名記者加入通訊軟體Signal上討論打擊青年運動（Houthi）叛軍的敏感群組對話，離...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050111.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663823"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T14:00:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "綠扁帽、國安顧問到聯合國大使 瓦爾茲重返白宮任新聞秘書",
+          "url": "https://www.cna.com.tw/news/aopl/202612050111.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T13:42:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普表示，聯合國大使瓦爾茲（Mike Waltz）將出任下一位白宮新聞秘書。瓦爾茲去年因不慎將一名記者加入通訊軟體Signal上討論打擊青年運動（Houthi）叛軍的敏感群組對話，離...",
+          "title": "曾誤邀記者加入敏感群組 川普挑選駐聯大使瓦爾茲任白宮新聞秘書",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663823"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T12:48:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "美國駐聯大使瓦爾茲將出任白宮新聞秘書 曾誤邀記者入敏感群組",
+          "url": "https://www.cna.com.tw/news/aopl/202612050093.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T04:54:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "川普前國安顧問波頓遭判6個月徒刑 川普稱罪有應得",
+          "url": "https://www.cna.com.tw/news/aopl/202612050007.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 4,
+      "displayScore": 135.86917501586544,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 2,
+        "base_score": 84.86917501586544,
+        "keyword_boost": 48.0,
+        "title_bonus": 3.0,
+        "score": 135.86917501586544,
+        "source_article_counts": {
+          "中央社": 3,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 2.584962500721156,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.75,
+        "dominant_source_penalty": 12.0
+      },
+      "matchedInterestKeywords": [
+        "國安",
+        "美國"
+      ],
+      "selectionReason": "文章數：4；來源數：2；分數：136；基準有效篇數：2.6；立場有效篇數：1.0；跨類型加分：+16；單一來源占比75%扣分：-12；命中重點字：國安、美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e046",
+      "date": "2026-12-05",
+      "title": "中國廚師紐約地鐵站遭痛毆喪命 12歲涉案少年預計被控謀殺",
+      "summary": "在紐約當廚師的42歲大陸移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案...",
+      "detailSummary": "在紐約當廚師的42歲大陸移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案...",
+      "fallbackSummary": "在紐約當廚師的42歲大陸移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案...",
+      "fallbackDetailSummary": "在紐約當廚師的42歲大陸移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/6813/9922486"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050212.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T21:49:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "在紐約當廚師的42歲大陸移民梁傑財（Jie Cai Liang，音譯）感恩節前夕在布魯克林一個地鐵站遭兩名青少年痛毆，案...",
+          "title": "猛踩致腦死…華裔廚師紐約地鐵站遭痛毆喪命 其中一名兇嫌年僅12歲",
+          "url": "https://udn.com/news/story/6813/9922486"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T21:30:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "中國廚師紐約地鐵站遭痛毆喪命 12歲涉案少年預計被控謀殺",
+          "url": "https://www.cna.com.tw/news/aopl/202612050212.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 113.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 48.0,
+        "title_bonus": 3.0,
+        "score": 113.0,
+        "source_article_counts": {
+          "聯合新聞網": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "中國",
+        "AI"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：113；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：中國、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e030",
+      "date": "2026-12-05",
+      "title": "紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況",
+      "summary": "美國亞利桑那州1架派珀PA-28小型飛機，3日晚間6時45分許在瓦萊（Valle）附近墜毀，導致機上3人全數罹難，至於事故原因尚不清楚。",
+      "detailSummary": "美國亞利桑那州1架派珀PA-28小型飛機，3日晚間6時45分許在瓦萊（Valle）附近墜毀，導致機上3人全數罹難，至於事故原因尚不清楚。 據《ABC》報導，美國聯邦航空總署...",
+      "fallbackSummary": "美國亞利桑那州1架派珀PA-28小型飛機，3日晚間6時45分許在瓦萊（Valle）附近墜毀，導致機上3人全數罹難，至於事故原因尚不清楚。",
+      "fallbackDetailSummary": "美國亞利桑那州1架派珀PA-28小型飛機，3日晚間6時45分許在瓦萊（Valle）附近墜毀，導致機上3人全數罹難，至於事故原因尚不清楚。 據《ABC》報導，美國聯邦航空總署...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663961"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T15:49:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國亞利桑那州1架派珀PA-28小型飛機，3日晚間6時45分許在瓦萊（Valle）附近墜毀，導致機上3人全數罹難，至於事故原因尚不清楚。 據《ABC》報導，美國聯邦航空總署...",
+          "title": "美亞利桑那州小型飛機墜毀 釀3人死亡",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663961"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T15:43:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "紐時：輝達、蘋果仍仰賴台製晶片 台積電亞利桑那廠難改變現況",
+          "url": "https://www.cna.com.tw/news/aopl/202612050141.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 113.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 48.0,
+        "title_bonus": 3.0,
+        "score": 113.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國",
+        "台積電"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：113；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：美國、台積電",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e010",
+      "date": "2026-12-05",
+      "title": "美軍F-16墜毀荷姆茲 伊朗：美方失誤導致友軍誤擊",
+      "summary": "美國空軍一架F-16戰鬥機4日在荷姆茲海峽周邊區域墜毀，飛行員彈射逃生後成功獲救，不排除是遭伊朗地對空飛彈擊中；德黑蘭則稱是美軍行動出現重大失誤，導致友軍誤擊。",
+      "detailSummary": "美國空軍一架F-16戰鬥機4日在荷姆茲海峽周邊區域墜毀，飛行員彈射逃生後成功獲救，不排除是遭伊朗地對空飛彈擊中；德黑蘭則稱是美軍行動出現重大失誤，導致友軍誤擊。 負責中東...",
+      "fallbackSummary": "美國空軍一架F-16戰鬥機4日在荷姆茲海峽周邊區域墜毀，飛行員彈射逃生後成功獲救，不排除是遭伊朗地對空飛彈擊中；德黑蘭則稱是美軍行動出現重大失誤，導致友軍誤擊。",
+      "fallbackDetailSummary": "美國空軍一架F-16戰鬥機4日在荷姆茲海峽周邊區域墜毀，飛行員彈射逃生後成功獲救，不排除是遭伊朗地對空飛彈擊中；德黑蘭則稱是美軍行動出現重大失誤，導致友軍誤擊。 負責中東...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664260"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050031.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/124061/9921577"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T22:33:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國空軍一架F-16戰鬥機4日在荷姆茲海峽周邊區域墜毀，飛行員彈射逃生後成功獲救，不排除是遭伊朗地對空飛彈擊中；德黑蘭則稱是美軍行動出現重大失誤，導致友軍誤擊。 負責中東...",
+          "title": "美軍F-16墜毀荷姆茲 伊朗：美方失誤導致友軍誤擊",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5664260"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T09:48:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "美軍F-16戰機墜毀荷莫茲海峽附近 川普稱飛行員已獲救",
+          "url": "https://www.cna.com.tw/news/aopl/202612050031.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T09:01:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "美國一架F-16戰機4日在荷莫茲海峽附近墜毀，飛行員獲一艘無人艇救起。美國總統川普接受記者採訪時表示，飛行員的狀況「非常良好」。",
+          "title": "影／美軍F-16戰機墜毀！網傳畫面疑似遭伊朗飛彈擊落 川普回應了",
+          "url": "https://udn.com/news/story/124061/9921577"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T08:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美軍一架單座F-16戰機週五（4日）在荷姆茲海峽上空執行例行巡邏任務時墜毀。所幸飛行員及時安全彈射逃生，並由一艘美軍無人艇協助救起；美方官員與美國總統川普均證實飛行員平安，失事原...",
+          "title": "美軍F-16墜毀荷姆茲海峽！ 飛行員彈射獲無人艇救起",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663577"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 4,
+      "displayScore": 113.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 3,
+        "base_score": 86.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 113.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 1,
+          "聯合新聞網": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：4；來源數：3；分數：113；基準有效篇數：1.0；立場有效篇數：3.0；跨類型加分：+16；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e028",
+      "date": "2026-12-05",
+      "title": "菲律賓海防隊：中國海警船發射水砲 阻撓菲方監控科研船",
+      "summary": "南海主權爭議持續升溫，菲律賓與中國海警船艦在海域頻頻交鋒，不過今日上午卻傳出一段令軍事迷啼笑皆非的廣播插曲。",
+      "detailSummary": "南海主權爭議持續升溫，菲律賓與中國海警船艦在海域頻頻交鋒，不過今日上午卻傳出一段令軍事迷啼笑皆非的廣播插曲。 軍事粉專「Taiwan ADIZ」記錄到，一架菲律賓政府...",
+      "fallbackSummary": "南海主權爭議持續升溫，菲律賓與中國海警船艦在海域頻頻交鋒，不過今日上午卻傳出一段令軍事迷啼笑皆非的廣播插曲。",
+      "fallbackDetailSummary": "南海主權爭議持續升溫，菲律賓與中國海警船艦在海域頻頻交鋒，不過今日上午卻傳出一段令軍事迷啼笑皆非的廣播插曲。 軍事粉專「Taiwan ADIZ」記錄到，一架菲律賓政府...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050198.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663878"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T19:14:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "菲律賓海防隊：中國海警船發射水砲 阻撓菲方監控科研船",
+          "url": "https://www.cna.com.tw/news/aopl/202612050198.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T14:29:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "南海主權爭議持續升溫，菲律賓與中國海警船艦在海域頻頻交鋒，不過今日上午卻傳出一段令軍事迷啼笑皆非的廣播插曲。 軍事粉專「Taiwan ADIZ」記錄到，一架菲律賓政府...",
+          "title": "獨家》菲國12次「用航空頻率」驅離中國海警 網笑：船艦根本收不到",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663878"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 113.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 48.0,
+        "title_bonus": 3.0,
+        "score": 113.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "中國",
+        "AI"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：113；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：中國、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e032",
+      "date": "2026-12-05",
+      "title": "科技疑慮加深 比特幣續弱跌破50000美元關卡",
+      "summary": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡。",
+      "detailSummary": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡。 根據紐約市場最新報價，繼前一個交易日下挫12%，比特幣今天再跌7.8...",
+      "fallbackSummary": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡。",
+      "fallbackDetailSummary": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡。 根據紐約市場最新報價，繼前一個交易日下挫12%，比特幣今天再跌7.8...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663547"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T21:55:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "比特幣續跌 重挫13.8%至4萬1399美元",
+          "url": "https://www.cna.com.tw/news/aopl/202612050218.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T02:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "受到市場擔憂人工智慧（AI）技術進步可能威脅加密貨幣所依賴的加密技術，比特幣今天再度大幅下滑，跌破50000美元關卡。 根據紐約市場最新報價，繼前一個交易日下挫12%，比特幣今天再跌7.8...",
+          "title": "科技疑慮加深 比特幣續弱跌破50000美元關卡",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663547"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e029",
+      "date": "2026-12-05",
+      "title": "胡德堡13死槍擊案經過17年 美軍準備槍決凶手",
+      "summary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。",
+      "detailSummary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。美國最高法院週五（4日）無異議駁回他暫緩執行的聲請，...",
+      "fallbackSummary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。",
+      "fallbackDetailSummary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。美國最高法院週五（4日）無異議駁回他暫緩執行的聲請，...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aopl/202612050225.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663568"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T23:28:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "胡德堡13死槍擊案經過17年 美軍準備槍決凶手",
+          "url": "https://www.cna.com.tw/news/aopl/202612050225.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T07:44:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國前陸軍精神科醫師哈桑（Nidal Hasan）2009年在德州胡德堡軍事基地（Fort Hood）槍殺13人，遭判處死刑。美國最高法院週五（4日）無異議駁回他暫緩執行的聲請，...",
+          "title": "最高法院放行！德州胡德堡槍手週六伏法 美軍65年來首例槍決",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663568"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e027",
+      "date": "2026-12-05",
+      "title": "談140億美元對台軍售案 川普：我們將會做出決定",
+      "summary": "美國總統川普4日前往加州雷根總統圖書館及公共事務中心參訪，過程中被問到140億美元（約新台幣4627億元）對台軍售案的進展，川普直說「我們將會做出決定（We'll make a ...",
+      "detailSummary": "美國總統川普4日前往加州雷根總統圖書館及公共事務中心參訪，過程中被問到140億美元（約新台幣4627億元）對台軍售案的進展，川普直說「我們將會做出決定（We'll make a ...",
+      "fallbackSummary": "美國總統川普4日前往加州雷根總統圖書館及公共事務中心參訪，過程中被問到140億美元（約新台幣4627億元）對台軍售案的進展，川普直說「我們將會做出決定（We'll make a ...",
+      "fallbackDetailSummary": "美國總統川普4日前往加州雷根總統圖書館及公共事務中心參訪，過程中被問到140億美元（約新台幣4627億元）對台軍售案的進展，川普直說「我們將會做出決定（We'll make a ...",
+      "why": "",
+      "category": "world",
+      "categoryLabel": "國際",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663709"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202612050053.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T11:41:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普4日前往加州雷根總統圖書館及公共事務中心參訪，過程中被問到140億美元（約新台幣4627億元）對台軍售案的進展，川普直說「我們將會做出決定（We'll make a ...",
+          "title": "談140億美元對台軍售案 川普：我們將會做出決定",
+          "url": "https://news.ltn.com.tw/news/world/breakingnews/5663709"
+        },
+        {
+          "category": "taiwan",
+          "category_label": "台灣／公共議題",
+          "published": "2026-12-05T10:55:00+08:00",
+          "source": "中央社政治",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "對台140億美元軍售案 川普：將作出決定",
+          "url": "https://www.cna.com.tw/news/aipl/202612050053.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：美國",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e001",
+      "date": "2026-12-05",
+      "title": "輝達：將由高階主管出席台積電活動 黃仁勳不會出席",
+      "summary": "台積電（2330）於美國時間12月4日舉行第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區，象徵美國擴廠計畫再向前推進。",
+      "detailSummary": "台積電（2330）於美國時間12月4日舉行第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區，象徵美國擴廠計畫再向前推進。台積電董事長暨總裁魏哲家表...",
+      "fallbackSummary": "台積電（2330）於美國時間12月4日舉行第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區，象徵美國擴廠計畫再向前推進。",
+      "fallbackDetailSummary": "台積電（2330）於美國時間12月4日舉行第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區，象徵美國擴廠計畫再向前推進。台積電董事長暨總裁魏哲家表...",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050183.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663741"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T17:57:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
+          "url": "https://www.cna.com.tw/news/afe/202612050183.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T13:39:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台積電亞利桑那州廠擴建 專家：台灣研發、美國擴產互補模式成形",
+          "url": "https://www.cna.com.tw/news/afe/202612050105.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T11:50:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台積電（2330）於美國時間12月4日舉行第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區，象徵美國擴廠計畫再向前推進。台積電董事長暨總裁魏哲家表...",
+          "title": "台積電亞利桑那州廠區空拍直擊！2650億美元打造美國半導體製造重鎮",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663741"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T09:52:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台積電（2330）美國亞利桑那州擴廠計畫再邁進一步，台積電於美國時間4日舉行亞利桑那州第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區。台積電董事長暨總...",
+          "title": "台積電美國第五座晶圓廠動土！魏哲家：累計投資上看2650億美元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663645"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T08:45:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普出席台積電亞利桑那州擴廠動土 金色鏟子帶上空軍一號[影]",
+          "url": "https://www.cna.com.tw/news/aopl/202612050022.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T08:17:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台積電亞利桑那州廠第5期工程在美國時間週五（4日）舉行動土典禮，在動土典禮中，主辦單位為偏愛鍍金物品的美國總統川普準備一把金色鏟子，川普在與魏哲家一同鏟土後表示，「我...",
+          "title": "傳說中生小孩的「神器」台積電有 川普超愛帶上空軍一號",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663578"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T08:16:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "台積電美國投資仍為2650億美元 川普喊價3650億",
+          "url": "https://www.cna.com.tw/news/aopl/202612050019.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T07:48:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普4日出席台積電亞利桑那州廠第5期工程動土典禮，並在致詞時稱，台積電將對美投資承諾提高至3650億美元。不過對此說法台積電隨後澄清，強調目前宣布在美投資總額是26...",
+          "title": "川普稱台積電對美投資承諾增至3650億美元 台積電澄清：仍是2650億",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663561"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T07:22:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "早安世界",
+          "title": "早安世界》台積電獲准赴日投資18.8億美元 與Sony合攻影像感測器",
+          "url": "https://www.cna.com.tw/news/ahel/202612055001.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T06:59:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
+          "url": "https://www.cna.com.tw/news/aopl/202612050013.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T06:45:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "台積電美廠擴建動土典禮 科技巨頭同台向魏哲家爭取產能[影]",
+          "url": "https://www.cna.com.tw/news/aopl/202612050012.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T05:54:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普今天前往亞利桑那州鳳凰城，出席台積電擴廠動土典禮。董事長魏哲家承諾在美打造「最先進的生態系」，對於川普宣稱，台積電在美總投資額將達「3650億美元」，台積電隨後表示，對美投...",
+          "title": "川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663555"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T05:45:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普在台積電亞利桑那州廠第5期工程動土典禮中表示，台積電將對美投資承諾提高至3650億美元。台積電稍後澄清，「目前宣布在美投資總額是2650億美元」。 台積電公關於川普致詞後透過...",
+          "title": "川普稱追加1000億美元 台積電：對美投資仍為2650億美元",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663554"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T05:43:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普出席台積電擴廠典禮 魏哲家承諾在美打造最先進生態系[影]",
+          "url": "https://www.cna.com.tw/news/aopl/202612050010.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T05:36:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普稱追加1000億美元 台積電：對美投資仍為2650億美元[影]",
+          "url": "https://www.cna.com.tw/news/aopl/202612050009.aspx"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T04:12:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普今天出席台積電亞利桑那州廠第5期工程動土典禮，這是承諾投資額達2650億美元計畫的一環。這項投資已經成為華府推動先進晶片製造回流美國的試金石。 路透社報導，台積電董事長暨總裁...",
+          "title": "川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663551"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T04:04:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "台積電",
+          "title": "川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫[影]",
+          "url": "https://www.cna.com.tw/news/aopl/202612050006.aspx"
+        },
+        {
+          "category": "world",
+          "category_label": "國際",
+          "published": "2026-12-05T00:45:00+08:00",
+          "source": "中央社國際",
+          "source_group": "中央社",
+          "summary": "輝達",
+          "title": "輝達：將由高階主管出席台積電活動 黃仁勳不會出席",
+          "url": "https://www.cna.com.tw/news/aopl/202612053001.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 18,
+      "displayScore": 235.56633498648137,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 18,
+        "source_count": 2,
+        "base_score": 160.56633498648137,
+        "keyword_boost": 72.0,
+        "title_bonus": 3.0,
+        "score": 235.56633498648137,
+        "source_article_counts": {
+          "中央社": 11,
+          "自由時報": 7
+        },
+        "baseline_effective_articles": 4.459431618637297,
+        "opinionated_effective_articles": 3.807354922057604,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6111111111111112,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "美國",
+        "台積電",
+        "半導體",
+        "AI"
+      ],
+      "selectionReason": "文章數：18；來源數：2；分數：236；基準有效篇數：4.5；立場有效篇數：3.8；跨類型加分：+16；命中重點字：美國、台積電、半導體、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e045",
+      "date": "2026-12-05",
+      "title": "中火燃煤又被傳全開 台電澄清:沒多發反而減發",
+      "summary": "網路謠傳台中電廠燃氣二號機昨（4）日「燃煤機組全開、減少燃氣發電」，台電澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則因目前處於試運轉測試階段，發電量依機組...",
+      "detailSummary": "網路謠傳台中電廠燃氣二號機昨（4）日「燃煤機組全開、減少燃氣發電」，台電澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則因目前處於試運轉測試階段，發電量依機組...",
+      "fallbackSummary": "網路謠傳台中電廠燃氣二號機昨（4）日「燃煤機組全開、減少燃氣發電」，台電澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則因目前處於試運轉測試階段，發電量依機組...",
+      "fallbackDetailSummary": "網路謠傳台中電廠燃氣二號機昨（4）日「燃煤機組全開、減少燃氣發電」，台電澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則因目前處於試運轉測試階段，發電量依機組...",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663949"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050133.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T15:20:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "網路謠傳台中電廠燃氣二號機昨（4）日「燃煤機組全開、減少燃氣發電」，台電澄清，燃煤機組配合降載，並未多發，反而減發，燃氣機組2號機則因目前處於試運轉測試階段，發電量依機組...",
+          "title": "中火燃煤又被傳全開 台電澄清:沒多發反而減發",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663949"
+        },
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T15:17:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "中火燃煤機組4日全開？台電澄清：全天減發3091萬度約3成",
+          "url": "https://www.cna.com.tw/news/afe/202612050133.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 65.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 65.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：2；來源數：2；分數：65；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e136",
+      "date": "2026-12-05",
+      "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
+      "summary": "美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。",
+      "detailSummary": "美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。他今天走訪亞利桑那州一座晶片廠，以行動凸顯全球晶圓代工龍頭台積電雄心勃勃的美國擴張計畫。 台積電今天舉行亞利桑那州廠擴建慶祝典禮...",
+      "fallbackSummary": "美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。",
+      "fallbackDetailSummary": "美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。他今天走訪亞利桑那州一座晶片廠，以行動凸顯全球晶圓代工龍頭台積電雄心勃勃的美國擴張計畫。 台積電今天舉行亞利桑那州廠擴建慶祝典禮...",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663562"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T10:32:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "美國總統川普正將經濟政策押注於人工智慧（AI）產業成長。他今天走訪亞利桑那州一座晶片廠，以行動凸顯全球晶圓代工龍頭台積電雄心勃勃的美國擴張計畫。 台積電今天舉行亞利桑那州廠擴建慶祝典禮...",
+          "title": "川普盛讚台積電擴張計畫 聚焦AI熱潮帶來就業提振經濟",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663562"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報"
+      ],
+      "articleCount": 1,
+      "displayScore": 43.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": -32.0,
+        "keyword_boost": 72.0,
+        "title_bonus": 3.0,
+        "score": 43.0,
+        "source_article_counts": {
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 24.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "美國",
+        "台積電",
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：43；基準有效篇數：0.0；立場有效篇數：1.0；純立場來源扣分：-24；單一來源占比100%扣分：-24；命中重點字：美國、台積電、AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e104",
+      "date": "2026-12-05",
+      "title": "泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+      "summary": "焦點：泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+      "detailSummary": "焦點：泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+      "fallbackSummary": "焦點：泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+      "fallbackDetailSummary": "焦點：泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+      "why": "",
+      "category": "finance",
+      "categoryLabel": "財經／市場",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/afe/202612050100.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "finance",
+          "category_label": "財經／市場",
+          "published": "2026-12-05T13:21:00+08:00",
+          "source": "中央社財經",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "泰國聯手輝達培育AI開發人才 5萬組免費API金鑰開放申請",
+          "url": "https://www.cna.com.tw/news/afe/202612050100.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 33.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 33.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：33；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e185",
+      "date": "2026-12-05",
+      "title": "AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+      "summary": "焦點：AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+      "detailSummary": "焦點：AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+      "fallbackSummary": "焦點：AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+      "fallbackDetailSummary": "焦點：AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+      "why": "",
+      "category": "tech_ai",
+      "categoryLabel": "科技／AI",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612050092.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "tech_ai",
+          "category_label": "科技／AI",
+          "published": "2026-12-05T12:47:00+08:00",
+          "source": "中央社科技",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+          "url": "https://www.cna.com.tw/news/ait/202612050092.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 33.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 33.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：33；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e183",
+      "date": "2026-12-05",
+      "title": "AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "summary": "焦點：AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "detailSummary": "焦點：AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "fallbackSummary": "焦點：AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "fallbackDetailSummary": "焦點：AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+      "why": "",
+      "category": "tech_ai",
+      "categoryLabel": "科技／AI",
+      "sourceCount": 1,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612050205.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "tech_ai",
+          "category_label": "科技／AI",
+          "published": "2026-12-05T19:40:00+08:00",
+          "source": "中央社科技",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "AI進展飛快威脅資安 義大利要求對加密系統進行盤點升級",
+          "url": "https://www.cna.com.tw/news/ait/202612050205.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "中央社"
+      ],
+      "articleCount": 1,
+      "displayScore": 33.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 1,
+        "source_count": 1,
+        "base_score": 6.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 33.0,
+        "source_article_counts": {
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 0.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 1.0,
+        "dominant_source_penalty": 24.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：1；來源數：1；分數：33；基準有效篇數：1.0；立場有效篇數：0.0；單一來源占比100%扣分：-24；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e003",
+      "date": "2026-12-05",
+      "title": "台鐵區間車扯斷電車線 台南善化到永康間雙向暫停駛",
+      "summary": "首次上稿12:20 更新時間19:13 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線暫時無法通車，維修人員接近中午將...",
+      "detailSummary": "首次上稿12:20 更新時間19:13 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線暫時無法通車，維修人員接近中午將...",
+      "fallbackSummary": "首次上稿12:20 更新時間19:13 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線暫時無法通車，維修人員接近中午將...",
+      "fallbackDetailSummary": "首次上稿12:20 更新時間19:13 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線暫時無法通車，維修人員接近中午將...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663774"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612050130.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T19:13:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿12:20 更新時間19:13 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線暫時無法通車，維修人員接近中午將...",
+          "title": "台鐵區間車扯斷電車線 善化至永康站明早恢復雙線通車",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663774"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T16:50:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿：13:35更新時間：16:50（更新內文） 台鐵3005次區間車今天（5日）上午8時20分許行經台南善化至永康站時，集電弓扯壞電車線，造成列車無法通行；台鐵公司...",
+          "title": "台鐵善化段雙向通車將等到明日 電車線扯斷仍行駛原因曝",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663839"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T16:21:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台鐵新市至永康間今天上午發生區間快車集電弓扯斷電車線，一度造成雙線不通，西正線已於上午11時30分搶通，恢復單線雙向行車。台鐵表示，東正線持續搶修，預計明天首班車前完成。 台鐵3005...",
+          "title": "新市至永康單線雙向行車 台鐵估東正線12/6首班車前搶通",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663952"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T15:06:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台鐵新市至永康西正線恢復單線雙向行車 東正線估12/6首班車前搶通",
+          "url": "https://www.cna.com.tw/news/ahel/202612050130.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T14:35:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿14:35 更新時間19:20 台鐵3005次區間車今天（5日）早上8點15分行駛台南新市至永康路段時，集電弓意外扯斷電車線，一度造成雙線暫停通車，受損列車停在永康站...",
+          "title": "台鐵區間車扯斷電車線影響雙線通車 善化火車站人潮塞爆",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663907"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T11:44:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "台鐵",
+          "title": "台鐵善化至永康雙線不通 估上午11時30分先搶通西正線",
+          "url": "https://www.cna.com.tw/news/ahel/202612050073.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:15:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台鐵3005次區間車今（5）日上午8時20分許行經台南善化至永康站時，意外扯斷電車線，造成雙線目前暫時無法通車，列車目前停在永康站，現場廣播預估2、3小時修復，提醒搭車民眾...",
+          "title": "台鐵區間車扯斷電車線 台南善化到永康間雙向暫停駛",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663657"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:03:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "台鐵",
+          "title": "台鐵新市站電車線脫落 台南善化至永康間雙線暫時不通",
+          "url": "https://www.cna.com.tw/news/ahel/202612050034.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 8,
+      "displayScore": 118.44459977496433,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 8,
+        "source_count": 2,
+        "base_score": 115.44459977496433,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 118.44459977496433,
+        "source_article_counts": {
+          "自由時報": 5,
+          "中央社": 3
+        },
+        "baseline_effective_articles": 2.584962500721156,
+        "opinionated_effective_articles": 3.321928094887362,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.625,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：8；來源數：2；分數：118；基準有效篇數：2.6；立場有效篇數：3.3；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e006",
+      "date": "2026-12-05",
+      "title": "高雄某國中生墜樓亡 校方：全力配合檢警調查",
+      "summary": "高雄市某國中昨日發生一年級學生在校園墜樓送醫搶救不治憾事，事件發生後，遭外界揣測、質疑遭霸凌，校方及教育局初步調查未曾反映此事，但社群平台上仍爭議不斷，為此，學生母親忍著哀傷在...",
+      "detailSummary": "高雄市某國中昨日發生一年級學生在校園墜樓送醫搶救不治憾事，事件發生後，遭外界揣測、質疑遭霸凌，校方及教育局初步調查未曾反映此事，但社群平台上仍爭議不斷，為此，學生母親忍著哀傷在...",
+      "fallbackSummary": "高雄市某國中昨日發生一年級學生在校園墜樓送醫搶救不治憾事，事件發生後，遭外界揣測、質疑遭霸凌，校方及教育局初步調查未曾反映此事，但社群平台上仍爭議不斷，為此，學生母親忍著哀傷在...",
+      "fallbackDetailSummary": "高雄市某國中昨日發生一年級學生在校園墜樓送醫搶救不治憾事，事件發生後，遭外界揣測、質疑遭霸凌，校方及教育局初步調查未曾反映此事，但社群平台上仍爭議不斷，為此，學生母親忍著哀傷在...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664197"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612050089.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/6898/9921742"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T20:51:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "高雄市某國中昨日發生一年級學生在校園墜樓送醫搶救不治憾事，事件發生後，遭外界揣測、質疑遭霸凌，校方及教育局初步調查未曾反映此事，但社群平台上仍爭議不斷，為此，學生母親忍著哀傷在...",
+          "title": "高雄墜樓國中生母親發聲澄清「霸凌」傳聞 盼停止不實言論",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664197"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T12:39:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "高雄某國中生墜樓亡 校方：全力配合檢警調查",
+          "url": "https://www.cna.com.tw/news/asoc/202612050089.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T11:52:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿：09:31更新時間：11:52 高雄市某明星國中一年級男學生，昨日下午5點多不明原因自5樓教室墜落1樓草地，經緊急送醫搶救，今（5日）清晨5點多宣告不治，校方一...",
+          "title": "高雄國一生墜樓今傷重不治 校慶園遊會喊卡",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663628"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:51:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "高雄一名國一學生昨天下午放學後在校內墜樓，送醫急救後，今天清晨5時許傷重不治。校長表示，學生放學後曾在美術館一帶哭泣，路人察覺異狀報警，校方接獲通知趕到時，學生已離開，現場只留下書包，將書包帶回查詢學生身分，幾分鐘後接獲墜樓消息。至於外傳涉及校園霸凌，教育局初步調查未發現霸凌，事發原因仍待釐清。",
+          "title": "高雄國一生校內墜樓不治 校長還原過程籲：勿揣測霸凌、周一啟動輔導",
+          "url": "https://udn.com/news/story/6898/9921742"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:41:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "高雄市某國中一名國一學生昨天從校內5樓墜落，送往高醫加護病房搶救，家屬與網友曾質疑是否涉及霸凌並引發議論，不料該名學生今天上午8時多突傳宣告不治，家屬悲慟趕赴派出所製作筆錄，校方今天也發出聲明給家長與同學，呼籲各界勿隨意揣測事件原因、勿在網路傳遞未經證實的訊息、影像或個資，同時宣布校慶園遊會取消，並已啟動輔導與關懷機制。",
+          "title": "墜樓國一學生搶救不治！校方發信籲勿揣測 家屬悲慟赴警局筆錄",
+          "url": "https://udn.com/news/story/6898/9921711"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社",
+        "聯合新聞網"
+      ],
+      "articleCount": 5,
+      "displayScore": 97.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 5,
+        "source_count": 3,
+        "base_score": 94.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 97.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "中央社": 1,
+          "聯合新聞網": 2
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 4.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.4,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：5；來源數：3；分數：97；基準有效篇數：1.0；立場有效篇數：4.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e008",
+      "date": "2026-12-05",
+      "title": "「百萬業績戰將」變酒駕殺手！房仲撞死超商女店員收押",
+      "summary": "首次上稿 19:52 更新時間23:48 自稱「大台中百萬業績戰將」、台中29歲李姓房仲今天（5日）在爛醉下開車逆向，撞死剛下班的賴姓超商女店員，李男酒測值高達每公升0....",
+      "detailSummary": "首次上稿 19:52 更新時間23:48 自稱「大台中百萬業績戰將」、台中29歲李姓房仲今天（5日）在爛醉下開車逆向，撞死剛下班的賴姓超商女店員，李男酒測值高達每公升0....",
+      "fallbackSummary": "首次上稿 19:52 更新時間23:48 自稱「大台中百萬業績戰將」、台中29歲李姓房仲今天（5日）在爛醉下開車逆向，撞死剛下班的賴姓超商女店員，李男酒測值高達每公升0....",
+      "fallbackDetailSummary": "首次上稿 19:52 更新時間23:48 自稱「大台中百萬業績戰將」、台中29歲李姓房仲今天（5日）在爛醉下開車逆向，撞死剛下班的賴姓超商女店員，李男酒測值高達每公升0....",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664194"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7320/9922247"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612050038.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T23:48:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 19:52 更新時間23:48 自稱「大台中百萬業績戰將」、台中29歲李姓房仲今天（5日）在爛醉下開車逆向，撞死剛下班的賴姓超商女店員，李男酒測值高達每公升0....",
+          "title": "「百萬業績戰將」變酒駕殺手！房仲撞死超商女店員收押",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664194"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T16:19:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "台中西屯區今凌晨傳酒駕死亡車禍，29歲李姓男子開1輛黑色小客車逆向，迎面撞擊剛下班的47歲超商賴姓女店員，人車一度遭拖行女子傷重慘死，李酒測值高達每公升0.95毫克；李男平時擔任房仲，外號「4哥」，名片上還印有「大台中百萬業績戰將」，警方以酒駕致死罪嫌送辦。",
+          "title": "房仲撞死超商女店員...酒測值0.95 他名片印「大台中百萬業績戰將」",
+          "url": "https://udn.com/news/story/7320/9922247"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T15:54:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台中市西屯區47歲賴姓超商女店員，今天（5日）凌晨下班返家途中，在距家門僅約600公尺處遭29歲李姓房仲酒駕逆向撞擊身亡，據了解，賴女平時下班總會到妹妹工作的滷味攤打招呼、等她...",
+          "title": "等不到一起回家！台中超商女店員魂斷酒駕 妹妹電話打不通成永別",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663973"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T11:00:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫...",
+          "title": "酒測值0.95！台中酒駕男逆向撞機車 超商女店員遭拖行40公尺慘死",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663694"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:15:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台中酒駕疑逆向撞機車釀1死 男遭逮車被扣",
+          "url": "https://www.cna.com.tw/news/asoc/202612050038.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 5,
+      "displayScore": 93.67970000576925,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 5,
+        "source_count": 3,
+        "base_score": 90.67970000576925,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 93.67970000576925,
+        "source_article_counts": {
+          "自由時報": 3,
+          "聯合新聞網": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.584962500721156,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：5；來源數：3；分數：94；基準有效篇數：1.0；立場有效篇數：3.6；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e007",
+      "date": "2026-12-05",
+      "title": "桃園竹圍福海宮主委遭槍殺 行兇管委投案警追查動機",
+      "summary": "桃園市竹圍福海宮管理委員呂榮輝，今天涉嫌槍殺主委陳日淡，鉅額拆遷補助、管理權爭議都未排除是呂行凶動機的可能性，外界因此對於仍在高等法院審理中的「陳日淡選任管理委員無效、與福海宮...",
+      "detailSummary": "桃園市竹圍福海宮管理委員呂榮輝，今天涉嫌槍殺主委陳日淡，鉅額拆遷補助、管理權爭議都未排除是呂行凶動機的可能性，外界因此對於仍在高等法院審理中的「陳日淡選任管理委員無效、與福海宮...",
+      "fallbackSummary": "桃園市竹圍福海宮管理委員呂榮輝，今天涉嫌槍殺主委陳日淡，鉅額拆遷補助、管理權爭議都未排除是呂行凶動機的可能性，外界因此對於仍在高等法院審理中的「陳日淡選任管理委員無效、與福海宮...",
+      "fallbackDetailSummary": "桃園市竹圍福海宮管理委員呂榮輝，今天涉嫌槍殺主委陳日淡，鉅額拆遷補助、管理權爭議都未排除是呂行凶動機的可能性，外界因此對於仍在高等法院審理中的「陳日淡選任管理委員無效、與福海宮...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664235"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7321/9922438"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612050139.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T21:28:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "桃園市竹圍福海宮管理委員呂榮輝，今天涉嫌槍殺主委陳日淡，鉅額拆遷補助、管理權爭議都未排除是呂行凶動機的可能性，外界因此對於仍在高等法院審理中的「陳日淡選任管理委員無效、與福海宮...",
+          "title": "竹圍福海宮主委遭槍殺身亡 管理權爭議官司引關注",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664235"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T20:18:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "桃園福海宮爆發管理權爭議，有信徒提告，指陳姓主委當初獲選管理委員時，已違反廟方舊章程排黑條款，且由陳去年間召集的信徒大會也有程序瑕疵；桃園地院審理後，確認陳選任無效、與福海宮間委任關係不存在，無召集權召集的決議不成立，全案上訴高院中。",
+          "title": "桃園竹圍福海宮管理權訴訟 主委資格一審獲判無效",
+          "url": "https://udn.com/news/story/7321/9922438"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T16:01:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "桃園市大園區竹圍福海宮呂姓管理委員今天中午12點左右，趁著陳姓主委抵達蘆竹區濱海路的竹圍福海宮臨時紅壇準備吃飯時，持槍射擊主委心臟，目擊過程的其他管理委員敘述，呂開完第1槍，先...",
+          "title": "桃園竹圍福海宮主委遭槍殺 行兇管委投案警追查動機",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663986"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T15:31:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "桃園竹圍福海宮主委遭槍擊身亡 槍手投案",
+          "url": "https://www.cna.com.tw/news/asoc/202612050139.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T14:12:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "桃園市某民俗促進會今天借用蘆竹區的竹圍福海宮臨時紅壇會議室開會，參與開會的69歲呂姓男子，於會後朝竹圍福海宮70歲陳姓主委的心臟、頭部各開1槍，陳姓主委緊急送醫仍回天乏術，呂男...",
+          "title": "與4億元拆遷補償費有關？ 桃園竹圍福海宮主委遭槍擊身亡、槍手投案",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663879"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 5,
+      "displayScore": 93.67970000576925,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 5,
+        "source_count": 3,
+        "base_score": 90.67970000576925,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 93.67970000576925,
+        "source_article_counts": {
+          "自由時報": 3,
+          "聯合新聞網": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.584962500721156,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：5；來源數：3；分數：94；基準有效篇數：1.0；立場有效篇數：3.6；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e043",
+      "date": "2026-12-05",
+      "title": "交通部擬試辦自駕巴士串聯桃機、淡江大橋 116年提方案",
+      "summary": "交通部研議導入智慧運輸科技輔助公共運輸服務創新，選擇具國際門戶與觀光旅運潛力廊道，規劃以「桃園國際機場」為起點，串聯台61線、淡江大橋及八里、淡水地區，打造全長約32公里的智慧...",
+      "detailSummary": "交通部研議導入智慧運輸科技輔助公共運輸服務創新，選擇具國際門戶與觀光旅運潛力廊道，規劃以「桃園國際機場」為起點，串聯台61線、淡江大橋及八里、淡水地區，打造全長約32公里的智慧...",
+      "fallbackSummary": "交通部研議導入智慧運輸科技輔助公共運輸服務創新，選擇具國際門戶與觀光旅運潛力廊道，規劃以「桃園國際機場」為起點，串聯台61線、淡江大橋及八里、淡水地區，打造全長約32公里的智慧...",
+      "fallbackDetailSummary": "交通部研議導入智慧運輸科技輔助公共運輸服務創新，選擇具國際門戶與觀光旅運潛力廊道，規劃以「桃園國際機場」為起點，串聯台61線、淡江大橋及八里、淡水地區，打造全長約32公里的智慧...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663936"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612050082.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T15:10:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "交通部研議導入智慧運輸科技輔助公共運輸服務創新，選擇具國際門戶與觀光旅運潛力廊道，規劃以「桃園國際機場」為起點，串聯台61線、淡江大橋及八里、淡水地區，打造全長約32公里的智慧...",
+          "title": "交通部擬在淡江大橋試辦AI自駕車 桃機-淡水全長約32公里",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663936"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T12:12:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "交通部擬試辦自駕巴士串聯桃機、淡江大橋 116年提方案",
+          "url": "https://www.cna.com.tw/news/ahel/202612050082.aspx"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "自由時報": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e042",
+      "date": "2026-12-05",
+      "title": "台灣閱讀節登場 教育部次長盼藉閱讀讓青少年遠離3C",
+      "summary": "〔記者李容萍／桃園報導〕一年一度「台灣閱讀節」今、明天在國家圖書館登場，桃園市立圖書館以「好好．走一趟 Take a Page. Take a Journey.」為主題，結合二〇二六…",
+      "detailSummary": "〔記者李容萍／桃園報導〕一年一度「台灣閱讀節」今、明天在國家圖書館登場，桃園市立圖書館以「好好．走一趟 Take a Page. Take a Journey.」為主題，結合二〇二六桃園閱讀節「在書裡，好好」療癒概念，設計三道闖關任務，帶領民眾體驗App 2.0借書、AI智慧選書及電子書服務。 集",
+      "fallbackSummary": "〔記者李容萍／桃園報導〕一年一度「台灣閱讀節」今、明天在國家圖書館登場，桃園市立圖書館以「好好．走一趟 Take a Page. Take a Journey.」為主題，結合二〇二六…",
+      "fallbackDetailSummary": "〔記者李容萍／桃園報導〕一年一度「台灣閱讀節」今、明天在國家圖書館登場，桃園市立圖書館以「好好．走一趟 Take a Page. Take a Journey.」為主題，結合二〇二六桃園閱讀節「在書裡，好好」療癒概念，設計三道闖關任務，帶領民眾體驗App 2.0借書、AI智慧選書及電子書服務。 集",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612050108.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/paper/1781080"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T13:45:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台灣閱讀節登場 教育部次長盼藉閱讀讓青少年遠離3C",
+          "url": "https://www.cna.com.tw/news/ahel/202612050108.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔記者李容萍／桃園報導〕一年一度「台灣閱讀節」今、明天在國家圖書館登場，桃園市立圖書館以「好好．走一趟 Take a Page. Take a Journey.」為主題，結合二〇二六桃園閱讀節「在書裡，好好」療癒概念，設計三道闖關任務，帶領民眾體驗App 2.0借書、AI智慧選書及電子書服務。 集",
+          "title": "台灣閱讀節 桃市圖推闖關、體驗AI選書",
+          "url": "https://news.ltn.com.tw/news/life/paper/1781080"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 2,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 2,
+        "source_count": 2,
+        "base_score": 62.0,
+        "keyword_boost": 24.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 1.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [
+        "AI"
+      ],
+      "selectionReason": "文章數：2；來源數：2；分數：89；基準有效篇數：1.0；立場有效篇數：1.0；跨類型加分：+16；命中重點字：AI",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e013",
+      "date": "2026-12-05",
+      "title": "男子鞋藏針孔逛商場偷拍2女裙底 雄院判刑8月",
+      "summary": "台北市立動物園昨天發生偷拍事件，24歲何姓男子涉嫌趁一名女遊客彎腰拿取行李時，持手機從後方偷拍裙底，被附近民眾發現，當場上前攔人。",
+      "detailSummary": "台北市立動物園昨天發生偷拍事件，24歲何姓男子涉嫌趁一名女遊客彎腰拿取行李時，持手機從後方偷拍裙底，被附近民眾發現，當場上前攔人。文山一分局警方獲報到場，查扣何男手機及記憶卡，並發現疑似還有數名女子遭偷拍的私密影像，訊後依妨害性隱私及性騷擾防治法等罪嫌移送台北地檢署偵辦。",
+      "fallbackSummary": "台北市立動物園昨天發生偷拍事件，24歲何姓男子涉嫌趁一名女遊客彎腰拿取行李時，持手機從後方偷拍裙底，被附近民眾發現，當場上前攔人。",
+      "fallbackDetailSummary": "台北市立動物園昨天發生偷拍事件，24歲何姓男子涉嫌趁一名女遊客彎腰拿取行李時，持手機從後方偷拍裙底，被附近民眾發現，當場上前攔人。文山一分局警方獲報到場，查扣何男手機及記憶卡，並發現疑似還有數名女子遭偷拍的私密影像，訊後依妨害性隱私及性騷擾防治法等罪嫌移送台北地檢署偵辦。",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7317/9922223"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663880"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612050078.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T15:57:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "台北市立動物園昨天發生偷拍事件，24歲何姓男子涉嫌趁一名女遊客彎腰拿取行李時，持手機從後方偷拍裙底，被附近民眾發現，當場上前攔人。文山一分局警方獲報到場，查扣何男手機及記憶卡，並發現疑似還有數名女子遭偷拍的私密影像，訊後依妨害性隱私及性騷擾防治法等罪嫌移送台北地檢署偵辦。",
+          "title": "木柵動物園女遊客被偷拍裙底風光 攝狼被抓查出還有數女受害",
+          "url": "https://udn.com/news/story/7317/9922223"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T14:19:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "24歲何姓男子，昨（4）日下午在台北市立動物園內，趁一名妙齡女子彎腰取行李時，從後方持手機偷拍裙底風光，被一旁熱心男子發現立即上前抓人，並且報警。指南派出所員警獲報趕抵，當場逮...",
+          "title": "北市動物園有偷拍狼！長髮男拍女裙底 熱心民眾圍捕報警",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663880"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T12:05:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "男子鞋藏針孔逛商場偷拍2女裙底 雄院判刑8月",
+          "url": "https://www.cna.com.tw/news/asoc/202612050078.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T10:17:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "倪姓男子在夢時代購物中心逛街，穿著鞋面挖空、藏有針孔攝影機的鞋子，先偷拍7樓櫃姐裙底，隨後又試圖偷拍另名逛街女子裙底未遂，被法官依無故攝錄他人性影像罪判刑8月，得易科罰金。 ...",
+          "title": "百貨逛街留意腳下異常！31歲噁男穿針孔鞋偷拍2女裙底",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663662"
+        }
+      ],
+      "sourceGroups": [
+        "聯合新聞網",
+        "自由時報",
+        "中央社"
+      ],
+      "articleCount": 4,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 3,
+        "base_score": 86.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "聯合新聞網": 1,
+          "自由時報": 2,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：3；分數：89；基準有效篇數：1.0；立場有效篇數：3.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e011",
+      "date": "2026-12-05",
+      "title": "竹市垃圾焚化廠人員墜垃圾貯坑 高虹安：全力搜救",
+      "summary": "首次上稿 17:20 更新時間21:45 新竹市環保局垃圾焚化廠委外廠商員工莊男，4日下午在垃圾貯坑工作時，遭陳姓清潔隊員所駕駛的垃圾車倒車不慎撞及，莊男當場掉進深20多公尺...",
+      "detailSummary": "首次上稿 17:20 更新時間21:45 新竹市環保局垃圾焚化廠委外廠商員工莊男，4日下午在垃圾貯坑工作時，遭陳姓清潔隊員所駕駛的垃圾車倒車不慎撞及，莊男當場掉進深20多公尺...",
+      "fallbackSummary": "首次上稿 17:20 更新時間21:45 新竹市環保局垃圾焚化廠委外廠商員工莊男，4日下午在垃圾貯坑工作時，遭陳姓清潔隊員所駕駛的垃圾車倒車不慎撞及，莊男當場掉進深20多公尺...",
+      "fallbackDetailSummary": "首次上稿 17:20 更新時間21:45 新竹市環保局垃圾焚化廠委外廠商員工莊男，4日下午在垃圾貯坑工作時，遭陳姓清潔隊員所駕駛的垃圾車倒車不慎撞及，莊男當場掉進深20多公尺...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664059"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7320/9922484"
+        },
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/asoc/202612050126.aspx"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T21:45:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "首次上稿 17:20 更新時間21:45 新竹市環保局垃圾焚化廠委外廠商員工莊男，4日下午在垃圾貯坑工作時，遭陳姓清潔隊員所駕駛的垃圾車倒車不慎撞及，莊男當場掉進深20多公尺...",
+          "title": "已燒成灰?清潔工掉進竹市焚化爐貯坑 疑似人骨證實非人體組織",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664059"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T21:34:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "新竹市垃圾焚化廠昨發生工作人員墜落垃圾貯坑事故，市府稍早說明，搜救人員於焚化爐爐床搜尋過程中發現疑似骨骸組織，經相關單位採樣檢驗後，已確認並非人體組織。市府全力協調相關單位投入搜救，並持續掌握搜尋進度，盼儘速尋獲失聯人員。",
+          "title": "竹市焚化廠事故持續搜救調查 疑似骨骸組織確認非人體組織",
+          "url": "https://udn.com/news/story/7320/9922484"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T14:52:00+08:00",
+          "source": "中央社社會",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "竹市垃圾焚化廠人員墜垃圾貯坑 高虹安：全力搜救",
+          "url": "https://www.cna.com.tw/news/asoc/202612050126.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T14:36:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "新竹市垃圾焚化廠昨天下午發生工作人員墜落垃圾貯坑事故，事故發生後市府立即啟動緊急應變機制，並協同消防及相關單位全力投入搜救，目前以人員搜救為最優先工作，盼儘速尋獲失聯人員。市長...",
+          "title": "竹市焚化廠人員昨掉進垃圾貯坑 迄今仍未尋獲",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663908"
+        }
+      ],
+      "sourceGroups": [
+        "自由時報",
+        "聯合新聞網",
+        "中央社"
+      ],
+      "articleCount": 4,
+      "displayScore": 89.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 4,
+        "source_count": 3,
+        "base_score": 86.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 89.0,
+        "source_article_counts": {
+          "自由時報": 2,
+          "聯合新聞網": 1,
+          "中央社": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 3.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.5,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：4；來源數：3；分數：89；基準有效篇數：1.0；立場有效篇數：3.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e019",
+      "date": "2026-12-05",
+      "title": "台北車站清潔員落軌 台鐵：釐清原因、加強安全管理",
+      "summary": "58歲陳姓外包清潔員今晚在台北火車站月台清運垃圾時，疑為避免碰撞往來旅客，推車時過於靠近月台邊緣，不慎連人帶垃圾車摔落軌道，所幸當時無列車進站，站務人員立刻救起並協助送醫。",
+      "detailSummary": "58歲陳姓外包清潔員今晚在台北火車站月台清運垃圾時，疑為避免碰撞往來旅客，推車時過於靠近月台邊緣，不慎連人帶垃圾車摔落軌道，所幸當時無列車進站，站務人員立刻救起並協助送醫。儘管排除外力，警方仍依規定以違反鐵路法函送裁處。",
+      "fallbackSummary": "58歲陳姓外包清潔員今晚在台北火車站月台清運垃圾時，疑為避免碰撞往來旅客，推車時過於靠近月台邊緣，不慎連人帶垃圾車摔落軌道，所幸當時無列車進站，站務人員立刻救起並協助送醫。",
+      "fallbackDetailSummary": "58歲陳姓外包清潔員今晚在台北火車站月台清運垃圾時，疑為避免碰撞往來旅客，推車時過於靠近月台邊緣，不慎連人帶垃圾車摔落軌道，所幸當時無列車進站，站務人員立刻救起並協助送醫。儘管排除外力，警方仍依規定以違反鐵路法函送裁處。",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 3,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612050224.aspx"
+        },
+        {
+          "source": "聯合新聞網",
+          "url": "https://udn.com/news/story/7320/9922516"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664231"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T23:07:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "台北車站清潔員落軌 台鐵：釐清原因、加強安全管理",
+          "url": "https://www.cna.com.tw/news/ahel/202612050224.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T22:26:00+08:00",
+          "source": "聯合新聞網",
+          "source_group": "聯合新聞網",
+          "summary": "58歲陳姓外包清潔員今晚在台北火車站月台清運垃圾時，疑為避免碰撞往來旅客，推車時過於靠近月台邊緣，不慎連人帶垃圾車摔落軌道，所幸當時無列車進站，站務人員立刻救起並協助送醫。儘管排除外力，警方仍依規定以違反鐵路法函送裁處。",
+          "title": "影／北車清潔員閃避旅客推垃圾車太靠邊 連人帶車落軌畫面曝光",
+          "url": "https://udn.com/news/story/7320/9922516"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T21:35:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "58歲陳姓台鐵清潔員，今（5）日晚間8時2分，推垃圾車經過台北車站台鐵第3月台11車A側時，未注意月台邊緣，不慎掉落軌道。幸好當時無列車通過，未造成列車延誤及其他人員傷亡等情事...",
+          "title": "北車清潔員誤踩月台邊緣墜軌 恐挨罰最高5萬元",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5664231"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "聯合新聞網",
+        "自由時報"
+      ],
+      "articleCount": 3,
+      "displayScore": 81.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 3,
+        "base_score": 78.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 81.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "聯合新聞網": 1,
+          "自由時報": 1
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.3333333333333333,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：3；分數：81；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    },
+    {
+      "id": "2026-12-05-e024",
+      "date": "2026-12-05",
+      "title": "彭啓明、李洋今揪團撿垃圾 環境部明年選拔國手赴日比賽",
+      "summary": "撿垃圾也能成為國手、代表台灣出國比賽！",
+      "detailSummary": "撿垃圾也能成為國手、代表台灣出國比賽！環境部今（5）日在台北市西本願寺廣場舉辦「PICK UP全台淨走」示範友誼賽，環境部長彭啓明、運動部長李洋及外交部次長吳志中組隊示範，與藝...",
+      "fallbackSummary": "撿垃圾也能成為國手、代表台灣出國比賽！",
+      "fallbackDetailSummary": "撿垃圾也能成為國手、代表台灣出國比賽！環境部今（5）日在台北市西本願寺廣場舉辦「PICK UP全台淨走」示範友誼賽，環境部長彭啓明、運動部長李洋及外交部次長吳志中組隊示範，與藝...",
+      "why": "",
+      "category": "society_life",
+      "categoryLabel": "社會／生活",
+      "sourceCount": 2,
+      "sources": [
+        {
+          "source": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612050088.aspx"
+        },
+        {
+          "source": "自由時報",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663775"
+        }
+      ],
+      "articles": [
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T12:38:00+08:00",
+          "source": "中央社生活",
+          "source_group": "中央社",
+          "summary": "",
+          "title": "環境部推「運動撿垃圾」 明年辦全國賽冠軍赴日參加世界盃",
+          "url": "https://www.cna.com.tw/news/ahel/202612050088.aspx"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T12:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "撿垃圾也能成為國手、代表台灣出國比賽！環境部今（5）日在台北市西本願寺廣場舉辦「PICK UP全台淨走」示範友誼賽，環境部長彭啓明、運動部長李洋及外交部次長吳志中組隊示範，與藝...",
+          "title": "彭啓明、李洋今揪團撿垃圾 環境部明年選拔國手赴日比賽",
+          "url": "https://news.ltn.com.tw/news/life/breakingnews/5663775"
+        },
+        {
+          "category": "society_life",
+          "category_label": "社會／生活",
+          "published": "2026-12-05T05:30:00+08:00",
+          "source": "自由時報",
+          "source_group": "自由時報",
+          "summary": "〔記者林曉雲／台北報導〕環境部昨日舉辦第卅一屆聯合國氣候變化大會（COP31）後綠色金融座談會，部長彭啓明提出五項做法，邀金融業帶動減碳。環境部將匡列五億元補貼企業減碳貸款利息，估可帶動百億元民間融資；財政部也將提供適宜的國有土地供企業綠美化，合格支出可全數列為所得稅費用扣除。 每家企業最高5千萬",
+          "title": "環境部推減碳貸款 估帶動百億融資",
+          "url": "https://news.ltn.com.tw/news/life/paper/1781077"
+        }
+      ],
+      "sourceGroups": [
+        "中央社",
+        "自由時報"
+      ],
+      "articleCount": 3,
+      "displayScore": 73.0,
+      "scoreComponents": {
+        "mode": "balanced",
+        "article_count": 3,
+        "source_count": 2,
+        "base_score": 70.0,
+        "keyword_boost": 0.0,
+        "title_bonus": 3.0,
+        "score": 73.0,
+        "source_article_counts": {
+          "中央社": 1,
+          "自由時報": 2
+        },
+        "baseline_effective_articles": 1.0,
+        "opinionated_effective_articles": 2.0,
+        "other_effective_articles": 0,
+        "cross_type_bonus": 16.0,
+        "baseline_pair_bonus": 0.0,
+        "opinionated_only_penalty": 0.0,
+        "dominant_source_ratio": 0.6666666666666666,
+        "dominant_source_penalty": 0.0
+      },
+      "matchedInterestKeywords": [],
+      "selectionReason": "文章數：3；來源數：2；分數：73；基準有效篇數：1.0；立場有效篇數：2.0；跨類型加分：+16",
+      "pinned": false,
+      "fromDigest": false,
+      "fromEvents": true,
+      "summarySource": "fallback"
+    }
+  ]
+}
